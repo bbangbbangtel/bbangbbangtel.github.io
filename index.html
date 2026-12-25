@@ -44,7 +44,7 @@
   .btn-open:hover{background:var(--blue-dark)}
 
   /* ── 히어로 : 빵빵통신 표지 ─────────── */
-  .hero{padding:104px 24px 92px;text-align:center;
+  .hero{padding:88px 24px 72px;text-align:center;
     background:
       radial-gradient(720px 420px at 50% -8%, #e3eeff 0%, rgba(227,238,255,0) 70%),
       linear-gradient(180deg,#fbfdff 0%,#fff 100%)}
@@ -99,6 +99,14 @@
   .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
   .plan{border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;background:#fff}
   .plan.hot{border:2px solid var(--blue);box-shadow:var(--shadow);position:relative}
+  .plans-sec{padding-top:56px}
+  .plan{display:flex;flex-direction:column}
+  .plan .net{float:right;font-size:13px;font-weight:700;color:var(--muted);padding-top:5px}
+  .btn-plan{margin-top:auto;display:block;text-align:center;padding:14px;border-radius:14px;border:1.5px solid var(--blue);color:var(--blue);font-weight:750;font-size:15.5px;transition:background .15s,color .15s}
+  .btn-plan:hover{background:var(--blue);color:#fff}
+  .btn-plan.solid{background:var(--blue);color:#fff}
+  .btn-plan.solid:hover{background:var(--blue-dark)}
+  .plan ul{margin-bottom:22px}
   .plan .tag{display:inline-block;font-size:13px;font-weight:800;color:var(--blue);
     background:#eaf2fe;border-radius:999px;padding:4px 12px}
   .plan h3{margin:16px 0 4px;font-size:18px;font-weight:800;letter-spacing:-.02em}
@@ -207,6 +215,18 @@
 
 <div class="wrap">
 
+<!-- 요금제 카드 : 메인 주인공 -->
+<section id="plans" class="plans-sec">
+  <div class="sec-head">
+    <span class="kicker">선불 요금제</span>
+    <h2>요금제부터 고르세요</h2>
+    <p>사용량에 맞는 요금제를 고르면 개통 신청으로 바로 이어집니다. 요금제와 혜택은 시점에 따라 바뀔 수 있으니 신청 화면에서 최종 조건을 확인하세요.</p>
+  </div>
+  <div class="plans"><div class="plan"><span class="tag">가볍게</span><span class="net">KT망</span><h3>선불 LTE 기본1</h3><p class="price">12,100원<small> / 월</small></p><ul><li>데이터 <b>300MB</b></li><li>통화 <b>50분</b> · 문자 <b>30건</b></li><li>번호 유지·가벼운 통화에</li></ul><a class="btn-plan" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div><div class="plan"><span class="tag">실속</span><span class="net">LG U+망</span><h3>L망 데이터 2.5GB</h3><p class="price">17,000원<small> / 월</small></p><ul><li>데이터 <b>2.5GB</b></li><li>통화 <b>100분</b> · 문자 <b>50건</b></li><li>통화와 데이터를 함께</li></ul><a class="btn-plan" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div><div class="plan hot"><span class="tag">많이 쓰는 분</span><span class="net">KT망</span><h3>선불396</h3><p class="price">39,600원<small> / 월</small></p><ul><li>데이터 <b>10.3GB</b></li><li>소진 후 <b>최대 3Mbps</b></li><li>통화·문자 <b>기본제공</b></li></ul><a class="btn-plan solid" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div><div class="plan"><span class="tag">데이터 넉넉히</span><span class="net">망은 신청 전 확인</span><h3>선불459</h3><p class="price">45,900원<small> / 월</small></p><ul><li>데이터 <b>20.3GB</b></li><li>통화·문자 조건은 신청 전 확인</li><li>동영상·데이터 다량 사용에</li></ul><a class="btn-plan" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div><div class="plan"><span class="tag">5G 데이터</span><span class="net">LG U+망</span><h3>L망 5G 20GB+</h3><p class="price">46,400원<small> / 월</small></p><ul><li>데이터 <b>20GB 이상</b></li><li>통화·문자 조건은 신청 전 확인</li><li>5G 단말로 데이터 위주 사용에</li></ul><a class="btn-plan" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div><div class="plan"><span class="tag">매일 꾸준히</span><span class="net">KT망</span><h3>선불선택770</h3><p class="price">77,000원<small> / 월</small></p><ul><li>데이터 <b>11GB + 매일 2GB</b></li><li>소진 후 <b>최대 3Mbps</b></li><li>매일 꾸준히 데이터 쓰는 분께</li></ul><a class="btn-plan" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></div></div>
+  <p class="fine">표시 요금 기준이며, 선불 차감 방식과 최초 충전액에 따라 실제 결제액이 달라질 수 있습니다. 처음 비용은 요금제에 유심비(경우에 따라 0원·5,000원·8,800원)가 더해질 수 있습니다.</p>
+  <a class="more" href="prepaid.html#plans">요금제 전체 보기 →</a>
+</section>
+
 <!-- 개통 방법 3단계 -->
 <section id="how">
   <div class="sec-head">
@@ -254,48 +274,6 @@
   <div class="note"><b>유심부터 사지 마세요.</b> 통신망이 맞지 않는 유심은 개통에 쓸 수 없습니다. 어떤 망으로 개통할지 정한 뒤에 유심을 준비하는 순서가 안전합니다.</div>
 </section>
 
-<!-- 요금제 -->
-<section id="plans">
-  <div class="sec-head">
-    <span class="kicker">요금제</span>
-    <h2>사용량에 맞춰 고르세요</h2>
-    <p>대표 요금제 3종입니다. 전체 요금제와 처음 비용 계산은 개통 방법 페이지에서 비교하실 수 있습니다.</p>
-  </div>
-  <div class="plans">
-    <div class="plan">
-      <span class="tag">가볍게</span>
-      <h3>선불 LTE 기본1 · KT망</h3>
-      <p class="price">12,100원<small> / 월</small></p>
-      <ul>
-        <li>데이터 <b>300MB</b></li>
-        <li>통화 <b>50분</b> · 문자 <b>30건</b></li>
-        <li>인증·연락 위주 세컨폰에</li>
-      </ul>
-    </div>
-    <div class="plan hot">
-      <span class="tag">보통</span>
-      <h3>LTE 선불396 · KT망</h3>
-      <p class="price">39,600원<small> / 월</small></p>
-      <ul>
-        <li>데이터 <b>10.3GB</b>, 소진 후 최대 3Mbps</li>
-        <li>통화·문자 <b>기본제공</b></li>
-        <li>일상 사용에 무난한 구성</li>
-      </ul>
-    </div>
-    <div class="plan">
-      <span class="tag">많이</span>
-      <h3>LTE 선불선택 770 · KT망</h3>
-      <p class="price">77,000원<small> / 월</small></p>
-      <ul>
-        <li>데이터 <b>11GB + 매일 2GB</b></li>
-        <li>소진 후 최대 3Mbps</li>
-        <li>통화·문자 <b>기본제공</b></li>
-      </ul>
-    </div>
-  </div>
-  <p class="fine">표시 요금 기준이며, 선불 차감 방식과 최초 충전액에 따라 실제 결제액이 달라질 수 있습니다. 요금제 변경·부가통화·테더링 조건은 신청 전에 확인해 주세요.</p>
-  <a class="more" href="prepaid.html#plans">전체 요금제 비교하기 →</a>
-</section>
 
 <!-- 케이스뱅크 중고폰 매입 -->
 <div class="casebank" id="casebank">
