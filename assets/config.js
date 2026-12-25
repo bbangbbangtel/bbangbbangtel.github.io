@@ -2,10 +2,10 @@
 window.BUSINESS_CONFIG = {
 
   // 공식 상호 / 브랜드
-  businessName: "휴대폰싸게파는사람들",
+  businessName: "케이스뱅크",
 
   // 기존 코드 호환용 매장명
-  storeName: "휴대폰싸게파는사람들",
+  storeName: "케이스뱅크",
 
   // 실제 오프라인 매장에서 보이는 간판명
   signName: "공구폰",
@@ -28,7 +28,5 @@ window.BUSINESS_CONFIG = {
   // 대표 공유 이미지
   ogImage: "https://bbangbbangtel.github.io/assets/og-image.png",
 
-  // Google Apps Script 배포 후 생성되는 /exec 주소
-  reviewApiUrl: "https://script.google.com/macros/s/AKfycbwGXp9cYdyafYLzeEgqhmut1X_M8jYN3KojGrSd-isNoMl57fXXzlfJWChWdtxCK7E/exec"
 
 };
