@@ -186,3 +186,8 @@ body .search-box span{font-size:13px!important}
 @media(max-width:380px){
   .cards{grid-template-columns:1fr}
 }
+
+/* 선불폰 요금제 표 가로 스크롤 */
+.table-scroll{overflow-x:auto;margin:15px 0}
+.table-scroll table{margin:0;min-width:560px}
+.prose td.price{font-weight:800;color:var(--brand);white-space:nowrap}
