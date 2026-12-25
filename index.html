@@ -3,174 +3,359 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>빵빵통신 선불폰 개통 · 케이스뱅크 중고폰 매입 | 광주</title>
-<meta name="description" content="선불폰 상황별 개통 안내와 요금제 비교, 중고폰 매입 상담까지. 빵빵통신과 케이스뱅크, 광주 광산구 매장에서 안내합니다.">
-<style>
-  :root{--ink:#1a1d21;--muted:#5b6470;--line:#e5e8ec;--brand:#0b5ed7;--brand-dark:#084298;--soft:#f6f8fb;--accent:#fff4e5;--accent-line:#f3d9ae;--radius:14px}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);background:#fff;font-size:17px;line-height:1.75;letter-spacing:-.01em;padding-bottom:76px}
-  .wrap{max-width:860px;margin:0 auto;padding:0 20px 72px}
-  header.top{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}
-  header.top .in{max-width:860px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-  header.top .logo{font-weight:800;color:var(--brand-dark);font-size:19px;text-decoration:none}
-  header.top nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15.5px}
-  header.top nav a{color:var(--ink);text-decoration:none}
-  header.top .call{margin-left:auto;font-weight:700;color:var(--brand-dark);text-decoration:none;font-size:15.5px}
-  .hero{background:linear-gradient(160deg,#0b5ed7,#084298);color:#fff;padding:56px 20px 44px;text-align:center}
-  .hero .shop{font-size:15px;opacity:.9;margin:0 0 10px}
-  .hero h1{font-size:32px;line-height:1.35;margin:0 0 14px;font-weight:800}
-  .hero p{margin:0 auto;max-width:620px;font-size:17px;opacity:.95}
-  .hero-cta{margin-top:26px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px}
-  .btn-white{background:#fff;color:var(--brand-dark)}
-  .btn-outline{border:1.5px solid rgba(255,255,255,.8);color:#fff}
-  .btn-main{background:var(--brand);color:#fff}
-  .btn-call{border:1.5px solid var(--brand);color:var(--brand-dark);background:#fff}
-  section{margin-top:52px}
-  h2.sec{font-size:24px;line-height:1.4;margin:0 0 6px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-  .sec-lead{color:var(--muted);margin:10px 0 20px}
-  h3{font-size:19px;margin:30px 0 8px;line-height:1.45}
-  p{margin:10px 0}
-  .cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-  .card{border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;background:#fff}
-  .card h3{margin:0 0 8px;font-size:17px;color:var(--brand-dark)}
-  .card p{margin:6px 0;font-size:15.5px}
-  .card .prep{color:var(--muted);font-size:14.5px}
-  .notice{background:var(--accent);border:1px solid var(--accent-line);border-radius:var(--radius);padding:16px 20px;margin:18px 0}
-  .notice b{color:#8a5a00}
-  .table-scroll{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:var(--radius)}
-  table{width:100%;border-collapse:collapse;font-size:15px;min-width:560px}
-  th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:var(--soft);font-weight:700;white-space:nowrap}
-  td.price{font-weight:800;color:var(--brand-dark);white-space:nowrap}
-  .tag{display:inline-block;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:999px;background:#e8f1fd;color:var(--brand-dark);margin-right:6px}
-  .cta{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center;margin-top:52px}
-  .cta h2{font-size:22px;margin:0 0 10px}
-  .cta .row{margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-  .store{margin-top:52px;border-top:2px solid var(--ink);padding-top:22px}
-  .store table{min-width:0}
-  .store th{width:130px;background:none}
-  .archive a{color:var(--brand-dark)}
-  footer{margin-top:44px;color:var(--muted);font-size:13.5px;line-height:1.7}
-  .dock{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);display:flex;z-index:20}
-  .dock a{flex:1;text-align:center;padding:14px 6px;font-weight:700;text-decoration:none;font-size:15.5px;color:var(--ink)}
-  .dock a.primary{background:var(--brand);color:#fff}
-  .dock a + a{border-left:1px solid var(--line)}
-  @media (max-width:640px){
-    body{font-size:16px}
-    .hero{padding:42px 18px 34px}
-    .hero h1{font-size:26px}
-    h2.sec{font-size:21px}
-    .cards{grid-template-columns:1fr}
-    header.top .call{display:none}
-  }
-</style>
+<title>빵빵통신 · 선불폰 개통 플랫폼 | 케이스뱅크 중고폰 매입 · 광주</title>
+<meta name="description" content="빵빵통신은 선불폰 개통 플랫폼입니다. 개통 방법과 요금제를 확인하고 바로 개통하세요. 케이스뱅크 중고폰 매입 상담, 광주 광산구 매장 안내.">
 <link rel="canonical" href="https://bbangbbangtel.github.io/">
-<meta property="og:title" content="빵빵통신 선불폰 개통 · 케이스뱅크 중고폰 매입 | 광주">
-<meta property="og:description" content="선불폰 상황별 개통 안내와 요금제 비교, 중고폰 매입 상담까지. 빵빵통신과 케이스뱅크, 광주 광산구 매장에서 안내합니다.">
+<meta property="og:title" content="빵빵통신 · 선불폰 개통 플랫폼">
+<meta property="og:description" content="개통 방법부터 요금제, 바로 개통까지. 케이스뱅크 중고폰 매입 상담도 함께 안내합니다.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bbangbbangtel.github.io/">
 <meta property="og:image" content="https://bbangbbangtel.github.io/assets/og-image.png">
+<style>
+  :root{
+    --ink:#0d1b33; --muted:#64718a; --line:#e6ebf3;
+    --blue:#1769e8; --blue-dark:#0f4fb4; --navy:#0a1f44;
+    --soft:#f5f8fd; --radius:24px;
+    --shadow:0 18px 44px rgba(13,38,84,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#fff;color:var(--ink);
+    font-family:Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+    font-size:17px;line-height:1.75;letter-spacing:-.01em;padding-bottom:104px;
+    -webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+  /* ── 헤더 ───────────────────────────── */
+  header.top{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.88);
+    backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(230,235,243,.9)}
+  header.top .in{max-width:1080px;margin:0 auto;padding:0 24px;height:68px;
+    display:flex;align-items:center;gap:34px}
+  .logo{font-size:22px;font-weight:900;letter-spacing:-.04em;white-space:nowrap}
+  .logo span{color:var(--blue)}
+  header.top nav{display:flex;gap:28px;font-size:15.5px;font-weight:600;color:#33415e}
+  header.top nav a{padding:6px 0;transition:color .15s}
+  header.top nav a:hover{color:var(--blue)}
+  .btn-open{margin-left:auto;background:var(--blue);color:#fff;font-weight:700;
+    font-size:15px;padding:11px 22px;border-radius:999px;white-space:nowrap;
+    box-shadow:0 8px 20px rgba(23,105,232,.28);transition:background .15s}
+  .btn-open:hover{background:var(--blue-dark)}
+
+  /* ── 히어로 : 빵빵통신 표지 ─────────── */
+  .hero{padding:104px 24px 92px;text-align:center;
+    background:
+      radial-gradient(720px 420px at 50% -8%, #e3eeff 0%, rgba(227,238,255,0) 70%),
+      linear-gradient(180deg,#fbfdff 0%,#fff 100%)}
+  .hero .label{display:inline-block;font-size:14px;font-weight:700;color:var(--blue);
+    background:#eaf2fe;border-radius:999px;padding:7px 16px;letter-spacing:.02em}
+  .hero h1{margin:26px 0 0;font-size:clamp(52px,9vw,88px);line-height:1.08;
+    font-weight:900;letter-spacing:-.045em;color:var(--navy)}
+  .hero h1 span{color:var(--blue)}
+  .hero .sub{margin:24px auto 0;max-width:600px;font-size:19px;line-height:1.7;color:var(--muted)}
+  .hero-cta{margin-top:40px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:16px 30px;border-radius:999px;
+    font-size:16.5px;font-weight:700;transition:transform .15s,background .15s,border-color .15s}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 28px rgba(23,105,232,.30)}
+  .btn-primary:hover{background:var(--blue-dark)}
+  .btn-ghost{background:#fff;color:var(--navy);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:#c4d4ee}
+  .hero .flow{margin-top:30px;font-size:14.5px;color:var(--muted)}
+  .hero .flow b{color:var(--navy)}
+
+  /* ── 섹션 공통 ──────────────────────── */
+  section{padding:84px 0 0}
+  .sec-head{max-width:640px}
+  .sec-head .kicker{font-size:14px;font-weight:800;color:var(--blue);letter-spacing:.04em}
+  .sec-head h2{margin:10px 0 0;font-size:clamp(28px,4vw,38px);line-height:1.3;
+    font-weight:850;letter-spacing:-.035em;color:var(--navy)}
+  .sec-head p{margin:14px 0 0;color:var(--muted);font-size:16.5px}
+  .more{display:inline-flex;align-items:center;gap:6px;margin-top:26px;
+    font-weight:700;font-size:15.5px;color:var(--blue)}
+  .more:hover{color:var(--blue-dark)}
+
+  /* ── 개통 방법 3단계 ────────────────── */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .step{background:var(--soft);border-radius:var(--radius);padding:32px 28px}
+  .step .num{display:flex;align-items:center;justify-content:center;width:40px;height:40px;
+    border-radius:50%;background:var(--blue);color:#fff;font-weight:800;font-size:17px}
+  .step h3{margin:20px 0 8px;font-size:20px;font-weight:800;letter-spacing:-.02em}
+  .step p{margin:0;font-size:15.5px;color:var(--muted)}
+
+  /* ── 상황별 타일 ────────────────────── */
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+  .tile{display:block;border:1px solid var(--line);border-radius:20px;padding:24px 22px;
+    transition:border-color .15s,box-shadow .15s,transform .15s;background:#fff}
+  .tile:hover{border-color:#c4d4ee;box-shadow:var(--shadow);transform:translateY(-2px)}
+  .tile h3{margin:0 0 6px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+  .tile p{margin:0;font-size:14.5px;line-height:1.65;color:var(--muted)}
+  .note{margin-top:20px;background:#fff8ec;border-radius:18px;padding:18px 22px;
+    font-size:15.5px;color:#6b4e12}
+  .note b{color:#8a5a00}
+
+  /* ── 요금제 카드 ────────────────────── */
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+  .plan{border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;background:#fff}
+  .plan.hot{border:2px solid var(--blue);box-shadow:var(--shadow);position:relative}
+  .plan .tag{display:inline-block;font-size:13px;font-weight:800;color:var(--blue);
+    background:#eaf2fe;border-radius:999px;padding:4px 12px}
+  .plan h3{margin:16px 0 4px;font-size:18px;font-weight:800;letter-spacing:-.02em}
+  .plan .price{margin:14px 0 2px;font-size:34px;font-weight:900;letter-spacing:-.03em;color:var(--navy)}
+  .plan .price small{font-size:15px;font-weight:600;color:var(--muted)}
+  .plan ul{margin:18px 0 0;padding:18px 0 0;border-top:1px solid var(--line);
+    list-style:none;font-size:15px;color:#3c4a66}
+  .plan li{padding:4px 0}
+  .plan li b{color:var(--navy)}
+  .fine{margin-top:18px;font-size:14px;color:var(--muted)}
+
+  /* ── 케이스뱅크 ─────────────────────── */
+  .casebank{margin-top:84px;background:var(--navy);border-radius:32px;
+    padding:56px;color:#dbe6f7}
+  .casebank .kicker{font-size:14px;font-weight:800;color:#7fb0f5;letter-spacing:.04em}
+  .casebank h2{margin:10px 0 0;font-size:clamp(28px,4vw,38px);font-weight:850;
+    letter-spacing:-.035em;color:#fff;line-height:1.3}
+  .casebank .lead{margin:14px 0 0;max-width:600px;font-size:16.5px;color:#a9bede}
+  .cb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+  .cb-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);
+    border-radius:20px;padding:26px}
+  .cb-card h3{margin:0 0 8px;font-size:17.5px;font-weight:800;color:#fff}
+  .cb-card p{margin:0;font-size:15px;line-height:1.7;color:#b9cbe8}
+  .casebank .warn{margin-top:22px;font-size:15px;color:#a9bede}
+  .casebank .warn b{color:#ffd98a}
+  .casebank .row{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
+  .btn-white{background:#fff;color:var(--navy)}
+  .btn-line{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+
+  /* ── 매장 안내 ──────────────────────── */
+  .store-rows{margin-top:36px;border-top:1px solid var(--line)}
+  .store-rows .row{display:grid;grid-template-columns:170px 1fr;gap:20px;
+    padding:20px 4px;border-bottom:1px solid var(--line);font-size:16px}
+  .store-rows dt{font-weight:800;color:var(--navy)}
+  .store-rows dd{margin:0;color:#3c4a66}
+  .store-rows a{color:var(--blue);font-weight:700}
+
+  /* ── 정보 자료실 ────────────────────── */
+  .archive{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+  .archive a{display:block;background:var(--soft);border-radius:20px;padding:26px 24px;
+    transition:background .15s,transform .15s}
+  .archive a:hover{background:#eaf2fe;transform:translateY(-2px)}
+  .archive h3{margin:0 0 6px;font-size:17px;font-weight:800;letter-spacing:-.02em}
+  .archive p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.65}
+
+  footer{margin-top:96px;padding:36px 0 8px;border-top:1px solid var(--line);
+    font-size:14px;line-height:1.8;color:var(--muted)}
+  footer .flogo{font-size:18px;font-weight:900;color:var(--navy);letter-spacing:-.03em}
+  footer .flogo span{color:var(--blue)}
+
+  /* ── 하단 상담 바 ───────────────────── */
+  .dock{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:40;
+    display:flex;gap:4px;background:rgba(10,31,68,.94);backdrop-filter:blur(14px);
+    border-radius:999px;padding:6px;box-shadow:0 18px 40px rgba(10,31,68,.35);
+    width:min(520px,calc(100% - 28px))}
+  .dock a{flex:1;text-align:center;padding:13px 6px;border-radius:999px;
+    font-weight:700;font-size:15px;color:#dbe6f7;white-space:nowrap}
+  .dock a.primary{background:var(--blue);color:#fff}
+
+  @media (max-width:860px){
+    header.top nav{display:none}
+    .steps,.plans{grid-template-columns:1fr}
+    .tiles,.archive{grid-template-columns:1fr 1fr}
+    .cb-grid{grid-template-columns:1fr}
+    .casebank{padding:40px 28px;border-radius:26px}
+  }
+  @media (max-width:560px){
+    body{font-size:16px}
+    .hero{padding:72px 20px 64px}
+    .hero .sub{font-size:17px}
+    section{padding-top:64px}
+    .tiles,.archive{grid-template-columns:1fr}
+    .store-rows .row{grid-template-columns:110px 1fr;gap:12px}
+    .btn{padding:15px 24px}
+  }
+</style>
 </head>
 <body>
 
 <header class="top">
   <div class="in">
-    <a class="logo" href="index.html">빵빵통신</a>
+    <a class="logo" href="index.html">빵빵<span>통신</span></a>
     <nav>
-      <a href="prepaid.html#situations">선불폰 개통</a>
+      <a href="prepaid.html">개통 방법</a>
       <a href="prepaid.html#plans">요금제</a>
       <a href="usedphone.html">중고폰 매입</a>
       <a href="store.html">매장 안내</a>
       <a href="guide/index.html">정보 자료실</a>
     </nav>
-    <a class="call" href="tel:01041911918">전화 010-4191-1918</a>
+    <a class="btn-open" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a>
   </div>
 </header>
 
+<!-- 표지 : 빵빵통신 = 선불폰 개통 플랫폼 -->
 <div class="hero">
-  <p class="shop">빵빵통신 · 선불폰 플랫폼</p>
-  <h1>선불폰 개통, 내 상황부터<br>확인하고 시작하세요</h1>
-  <p>미납·정지, 새 번호, 인증서가 없는 경우까지. 상황별로 준비물과 순서를 정리했고, 막히면 전화·카카오로 바로 물어보실 수 있습니다.</p>
+  <span class="label">선불폰 개통 플랫폼</span>
+  <h1>빵빵<span>통신</span></h1>
+  <p class="sub">미납·정지, 새 번호, 인증서가 없는 경우까지.<br>
+  내 상황에 맞는 개통 방법을 확인하고, 바로 개통하세요.</p>
   <div class="hero-cta">
-    <a class="btn btn-white" href="https://www.n-telecom.co.kr/bbangbbangtel">선불폰 개통하기</a>
-    <a class="btn btn-outline" href="tel:01041911918">전화 상담 010-4191-1918</a>
+    <a class="btn btn-ghost" href="prepaid.html">개통 방법 보기</a>
+    <a class="btn btn-primary" href="https://www.n-telecom.co.kr/bbangbbangtel">바로 개통하기</a>
   </div>
+  <p class="flow"><b>방법 확인</b> → 요금제 선택 → <b>개통 신청</b> 순서로 진행됩니다</p>
 </div>
 
 <div class="wrap">
 
-<section id="prepaid">
-  <h2 class="sec">내 상황별 선불폰 안내</h2>
-  <p class="sec-lead">상황을 고르면 준비할 것과 다음 단계를 알려드립니다. 자세한 순서는 선불폰 안내 페이지에 정리돼 있습니다.</p>
-  <div class="cards">
-    <div class="card"><h3>미납·정지 중이에요</h3><p>쓰던 회선이 정지된 상태에서도 새 번호 신청이 가능한 경우가 있습니다. 현재 통신망과 정지 상태부터 확인하세요.</p><p class="prep">준비: 신분증, 본인인증 수단</p></div>
-    <div class="card"><h3>새 번호가 필요해요</h3><p>유심과 본인인증 수단만 준비하면 웹·앱으로 신청할 수 있습니다. 신규가입 접수 시간은 08:00~21:50입니다.</p><p class="prep">준비: 신분증, 사용할 휴대폰, 호환 유심</p></div>
-    <div class="card"><h3>인증서가 없어요</h3><p>간편인증이 가능한지 먼저 확인하세요. 인증수단이 없으면 상담으로 가능한 진행 경로를 안내합니다.</p><p class="prep">준비: 현재 상황 설명</p></div>
-    <div class="card"><h3>유심을 샀어요</h3><p>구입한 유심의 통신망(KT망·LG U+망)이 신청하려는 망과 맞는지 먼저 확인하세요. 유심 일련번호는 신청 화면에만 입력합니다.</p><p class="prep">준비: 유심 제품명·통신망 확인</p></div>
-    <div class="card"><h3>직권해지됐어요</h3><p>기존 번호를 다시 쓸 수 있는지와 새 번호 신청은 별도 확인이 필요합니다. 해지 상태와 쓰던 통신사를 알려 주세요.</p><p class="prep">준비: 해지 상태, 인증 가능 여부</p></div>
-    <div class="card"><h3>신용 문제로 걱정돼요</h3><p>신용 문제와 통신요금 미납은 구분해서 상담합니다. 가입 제한과 본인확인 조건을 먼저 확인해 드립니다.</p><p class="prep">준비: 미납 여부 확인</p></div>
-    <div class="card"><h3>업무용·세컨폰이에요</h3><p>통화가 많은지, 문자·인증 위주인지, 데이터 사용량이 얼마인지에 따라 맞는 요금제가 달라집니다.</p><p class="prep">준비: 예상 통화·데이터 사용량</p></div>
-    <div class="card"><h3>외국인·미성년자예요</h3><p>체류 자격, 신분증 종류, 법정대리인 동의 등 대상별로 준비사항이 다릅니다. 신청 전에 상담으로 확인하세요.</p><p class="prep">준비: 신분증 종류, 보호자 동의 여부</p></div>
+<!-- 개통 방법 3단계 -->
+<section id="how">
+  <div class="sec-head">
+    <span class="kicker">개통 방법</span>
+    <h2>세 단계면 개통 준비가 끝납니다</h2>
+    <p>순서대로 확인하면 헤맬 일이 없습니다. 자세한 준비물과 주의사항은 개통 방법 페이지에 정리돼 있습니다.</p>
   </div>
-  <div class="notice"><b>유심부터 사지 마세요.</b> 통신망이 맞지 않는 유심은 개통에 쓸 수 없습니다. 어떤 망으로 개통할지 정한 뒤에 유심을 준비하는 순서가 안전합니다.</div>
+  <div class="steps">
+    <div class="step">
+      <span class="num">1</span>
+      <h3>유심 준비</h3>
+      <p>개통할 통신망(KT망·LG U+망)을 먼저 정하고, 그 망에 맞는 유심을 준비합니다. 순서를 바꾸면 유심을 다시 사야 할 수 있습니다.</p>
+    </div>
+    <div class="step">
+      <span class="num">2</span>
+      <h3>개통 신청</h3>
+      <p>본인인증 후 웹·앱에서 신청합니다. 신규가입 접수는 08:00~21:50, 번호이동은 10:00~19:50입니다.</p>
+    </div>
+    <div class="step">
+      <span class="num">3</span>
+      <h3>충전하고 사용</h3>
+      <p>개통 후 첫 충전을 하고 잔액을 확인합니다. 유심 인식이 안 되면 재부팅부터 순서대로 확인하세요.</p>
+    </div>
+  </div>
+  <a class="more" href="prepaid.html">개통 방법 자세히 보기 →</a>
 </section>
 
+<!-- 상황별 안내 -->
+<section id="situations">
+  <div class="sec-head">
+    <span class="kicker">상황별 안내</span>
+    <h2>내 상황부터 확인하세요</h2>
+    <p>상황마다 준비할 것과 가능한 경로가 다릅니다. 해당되는 상황을 눌러 확인해 보세요.</p>
+  </div>
+  <div class="tiles">
+    <a class="tile" href="prepaid.html#situations"><h3>미납·정지 중이에요</h3><p>정지 상태에서도 새 번호 신청이 가능한 경우가 있습니다.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>새 번호가 필요해요</h3><p>유심과 본인인증 수단만 준비하면 신청할 수 있습니다.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>인증서가 없어요</h3><p>간편인증 가능 여부부터 확인하세요.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>유심을 샀어요</h3><p>유심의 통신망이 신청하려는 망과 맞는지 먼저 확인하세요.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>직권해지됐어요</h3><p>기존 번호 재사용과 새 번호 신청은 별도 확인이 필요합니다.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>신용 문제로 걱정돼요</h3><p>신용 문제와 통신요금 미납은 구분해서 상담합니다.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>업무용·세컨폰이에요</h3><p>통화·데이터 사용량에 따라 맞는 요금제가 달라집니다.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>외국인·미성년자예요</h3><p>신분증 종류와 보호자 동의 등 준비사항이 다릅니다.</p></a>
+  </div>
+  <div class="note"><b>유심부터 사지 마세요.</b> 통신망이 맞지 않는 유심은 개통에 쓸 수 없습니다. 어떤 망으로 개통할지 정한 뒤에 유심을 준비하는 순서가 안전합니다.</div>
+</section>
+
+<!-- 요금제 -->
 <section id="plans">
-  <h2 class="sec">선불 요금제, 대표 3종만 먼저</h2>
-  <p class="sec-lead">사용량 기준으로 고른 대표 요금제입니다. 전체 요금제와 처음 비용 계산은 선불폰 안내 페이지에서 비교하실 수 있습니다.</p>
-  <div class="table-scroll">
-  <table>
-    <tr><th>구분</th><th>요금제</th><th>월 요금</th><th>데이터</th><th>통화·문자</th></tr>
-    <tr><td><span class="tag">가볍게</span></td><td>선불 LTE 기본1 (KT망)</td><td class="price">12,100원</td><td>300MB</td><td>통화 50분 · 문자 30건</td></tr>
-    <tr><td><span class="tag">보통</span></td><td>LTE 선불396 (KT망)</td><td class="price">39,600원</td><td>10.3GB, 소진 후 최대 3Mbps</td><td>기본제공</td></tr>
-    <tr><td><span class="tag">많이</span></td><td>LTE 선불선택 770 (KT망)</td><td class="price">77,000원</td><td>11GB + 매일 2GB, 소진 후 최대 3Mbps</td><td>기본제공</td></tr>
-  </table>
+  <div class="sec-head">
+    <span class="kicker">요금제</span>
+    <h2>사용량에 맞춰 고르세요</h2>
+    <p>대표 요금제 3종입니다. 전체 요금제와 처음 비용 계산은 개통 방법 페이지에서 비교하실 수 있습니다.</p>
   </div>
-  <p>표시 요금 기준이며, 선불 차감 방식과 최초 충전액에 따라 실제 결제액이 달라질 수 있습니다. 요금제 변경·부가통화·테더링 조건은 신청 전에 확인해 주세요.</p>
-</section>
-
-<section id="casebank">
-  <h2 class="sec">케이스뱅크 중고폰 매입</h2>
-  <p class="sec-lead">안 쓰는 휴대폰, 매장에서 상태 확인 후 매입 상담을 받으실 수 있습니다.</p>
-  <div class="cards">
-    <div class="card"><h3>매입 상담 순서</h3><p>기종과 상태를 알려 주시면 매입 가능 여부부터 확인합니다. 방문하시면 기기 검수 후 조건을 안내합니다.</p><p class="prep">준비: 기종명, 외관·기능 상태</p></div>
-    <div class="card"><h3>팔기 전에 확인할 것</h3><p>정상해지 여부, 분실·도난 신고 여부, 데이터 삭제와 초기화 상태를 먼저 확인하세요. 조건에 따라 매입이 어려울 수 있습니다.</p><p class="prep">준비: 신분증, 충전기 등 구성품(있는 경우)</p></div>
+  <div class="plans">
+    <div class="plan">
+      <span class="tag">가볍게</span>
+      <h3>선불 LTE 기본1 · KT망</h3>
+      <p class="price">12,100원<small> / 월</small></p>
+      <ul>
+        <li>데이터 <b>300MB</b></li>
+        <li>통화 <b>50분</b> · 문자 <b>30건</b></li>
+        <li>인증·연락 위주 세컨폰에</li>
+      </ul>
+    </div>
+    <div class="plan hot">
+      <span class="tag">보통</span>
+      <h3>LTE 선불396 · KT망</h3>
+      <p class="price">39,600원<small> / 월</small></p>
+      <ul>
+        <li>데이터 <b>10.3GB</b>, 소진 후 최대 3Mbps</li>
+        <li>통화·문자 <b>기본제공</b></li>
+        <li>일상 사용에 무난한 구성</li>
+      </ul>
+    </div>
+    <div class="plan">
+      <span class="tag">많이</span>
+      <h3>LTE 선불선택 770 · KT망</h3>
+      <p class="price">77,000원<small> / 월</small></p>
+      <ul>
+        <li>데이터 <b>11GB + 매일 2GB</b></li>
+        <li>소진 후 최대 3Mbps</li>
+        <li>통화·문자 <b>기본제공</b></li>
+      </ul>
+    </div>
   </div>
-  <div class="notice"><b>매입가는 기종·상태·시점에 따라 달라집니다.</b> 전화나 카카오로 기종과 상태를 알려 주시면 방문 전에 먼저 확인해 드립니다.</div>
-  <p><a class="btn btn-main" href="tel:01041911918">매입 전화 상담</a> <a class="btn btn-call" href="https://pf.kakao.com/_nQXxdn">카카오 상담</a></p>
+  <p class="fine">표시 요금 기준이며, 선불 차감 방식과 최초 충전액에 따라 실제 결제액이 달라질 수 있습니다. 요금제 변경·부가통화·테더링 조건은 신청 전에 확인해 주세요.</p>
+  <a class="more" href="prepaid.html#plans">전체 요금제 비교하기 →</a>
 </section>
 
-<section class="store" id="store">
-  <h2 class="sec">매장 안내</h2>
-  <p class="sec-lead">오프라인 매장은 휴대폰싸게파는사람들, 간판은 공구폰입니다. 선불폰 개통 상담과 중고폰 매입 상담을 받으실 수 있습니다.</p>
-  <table>
-    <tr><th>상호</th><td>휴대폰싸게파는사람들 (매장 간판: 공구폰)</td></tr>
-    <tr><th>주소</th><td>광주광역시 광산구 장신로 134 1층 106호</td></tr>
-    <tr><th>운영시간</th><td>10:30 ~ 20:30</td></tr>
-    <tr><th>전화</th><td><a href="tel:01041911918">010-4191-1918</a></td></tr>
-    <tr><th>상담 업무</th><td>선불폰 개통 안내(빵빵통신), 중고폰 매입(케이스뱅크)</td></tr>
-  </table>
-</section>
-
-<section class="archive" id="archive">
-  <h2 class="sec">정보 자료실</h2>
-  <p class="sec-lead">휴대폰 구매와 사용에 관한 정보 글은 자료실에 모아 두었습니다.</p>
-  <p><a href="guide/index.html">휴대폰 구매가이드</a> · <a href="galaxy.html">갤럭시 사용법</a> · <a href="iphone.html">아이폰 사용법</a> · <a href="data-transfer.html">데이터 이동 방법</a></p>
-</section>
-
-<div class="cta">
-  <h2>조건이 복잡하면 직접 비교해드립니다</h2>
-  <p>현재 상황, 쓰던 통신사, 필요한 데이터 양을 알려 주시면 맞는 개통 방법과 요금제를 정리해 드립니다.</p>
+<!-- 케이스뱅크 중고폰 매입 -->
+<div class="casebank" id="casebank">
+  <span class="kicker">케이스뱅크</span>
+  <h2>안 쓰는 휴대폰,<br>중고폰 매입 상담</h2>
+  <p class="lead">기종과 상태를 알려 주시면 매입 가능 여부부터 확인합니다. 매장에서 검수 후 조건을 안내해 드립니다.</p>
+  <div class="cb-grid">
+    <div class="cb-card">
+      <h3>매입 상담 순서</h3>
+      <p>전화·카카오로 기종과 상태를 먼저 알려 주세요. 방문하시면 기기 검수 후 매입 조건을 안내합니다.</p>
+    </div>
+    <div class="cb-card">
+      <h3>팔기 전에 확인할 것</h3>
+      <p>정상해지 여부, 분실·도난 신고 여부, 데이터 삭제와 초기화 상태를 먼저 확인하세요. 조건에 따라 매입이 어려울 수 있습니다.</p>
+    </div>
+  </div>
+  <p class="warn"><b>매입가는 기종·상태·시점에 따라 달라집니다.</b> 방문 전에 전화나 카카오로 먼저 확인하시면 헛걸음을 줄일 수 있습니다.</p>
   <div class="row">
-    <a class="btn btn-main" href="https://www.n-telecom.co.kr/bbangbbangtel">선불폰 개통하기</a>
-    <a class="btn btn-call" href="tel:01041911918">전화 상담</a>
+    <a class="btn btn-white" href="tel:01041911918">매입 전화 상담</a>
+    <a class="btn btn-line" href="https://pf.kakao.com/_nQXxdn">카카오 상담</a>
+    <a class="btn btn-line" href="usedphone.html">매입 안내 보기</a>
   </div>
 </div>
 
+<!-- 매장 안내 -->
+<section id="store">
+  <div class="sec-head">
+    <span class="kicker">매장 안내</span>
+    <h2>광주 광산구 매장에서<br>직접 상담받으세요</h2>
+    <p>오프라인 매장은 휴대폰싸게파는사람들, 간판은 공구폰입니다. 선불폰 개통 상담과 중고폰 매입 상담을 받으실 수 있습니다.</p>
+  </div>
+  <dl class="store-rows">
+    <div class="row"><dt>상호</dt><dd>휴대폰싸게파는사람들 (매장 간판: 공구폰)</dd></div>
+    <div class="row"><dt>주소</dt><dd>광주광역시 광산구 장신로 134 1층 106호</dd></div>
+    <div class="row"><dt>운영시간</dt><dd>10:30 ~ 20:30</dd></div>
+    <div class="row"><dt>전화</dt><dd><a href="tel:01041911918">010-4191-1918</a></dd></div>
+    <div class="row"><dt>상담 업무</dt><dd>선불폰 개통 안내(빵빵통신) · 중고폰 매입(케이스뱅크)</dd></div>
+  </dl>
+  <a class="more" href="store.html">매장 안내 자세히 보기 →</a>
+</section>
+
+<!-- 정보 자료실 -->
+<section id="archive">
+  <div class="sec-head">
+    <span class="kicker">정보 자료실</span>
+    <h2>휴대폰 정보, 모아 두었습니다</h2>
+    <p>구매 가이드와 기기 사용법은 자료실에서 확인하세요.</p>
+  </div>
+  <div class="archive">
+    <a href="guide/index.html"><h3>구매가이드</h3><p>기종 선택과 요금 조건을 따져보는 기준</p></a>
+    <a href="galaxy.html"><h3>갤럭시 사용법</h3><p>기능별 설정과 활용 방법</p></a>
+    <a href="iphone.html"><h3>아이폰 사용법</h3><p>기능별 설정과 활용 방법</p></a>
+    <a href="data-transfer.html"><h3>데이터 이동</h3><p>새 기기로 옮길 때 확인할 순서</p></a>
+  </div>
+</section>
+
 <footer>
-  빵빵통신은 N플랫폼(앤텔레콤) 기반으로 선불폰 개통을 안내합니다. 개인별 상황과 본인확인 조건에 따라 실제 개통 가능 여부는 달라질 수 있습니다.<br>
-  휴대폰싸게파는사람들 · 광주광역시 광산구 장신로 134 1층 106호 · 010-4191-1918
+  <p class="flogo">빵빵<span>통신</span></p>
+  <p>빵빵통신은 N플랫폼(앤텔레콤) 기반으로 선불폰 개통을 안내합니다. 개인별 상황과 본인확인 조건에 따라 실제 개통 가능 여부는 달라질 수 있습니다.<br>
+  휴대폰싸게파는사람들 · 광주광역시 광산구 장신로 134 1층 106호 · 010-4191-1918</p>
 </footer>
 
 </div>
@@ -178,7 +363,7 @@
 <nav class="dock">
   <a href="tel:01041911918">전화 상담</a>
   <a href="https://pf.kakao.com/_nQXxdn">카카오 상담</a>
-  <a class="primary" href="https://www.n-telecom.co.kr/bbangbbangtel">선불폰 개통</a>
+  <a class="primary" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a>
 </nav>
 
 </body>
