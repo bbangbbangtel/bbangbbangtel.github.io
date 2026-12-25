@@ -8,7 +8,7 @@ window.BUSINESS_CONFIG = {
   storeName: "케이스뱅크",
 
   // 실제 오프라인 매장에서 보이는 간판명
-  signName: "공구폰",
+  signName: "케이스뱅크",
 
   // 상담 연락처
   phone: "010-4191-1918",
@@ -18,9 +18,9 @@ window.BUSINESS_CONFIG = {
   kakaoUrl: "https://pf.kakao.com/_nQXxdn",
 
   // 매장정보
-  address: "광주광역시 광산구 장신로 134 1층 106호",
+  address: "광주통합특별시 광산구 장신로 120 1층 106-1호",
   hours: "10:30 ~ 20:30",
-  parking: "놀부부대찌개 옆 지하주차장 이용",
+  parking: "본건물 주차장 (W여성병원 제2주차장)에 주차",
 
   // 공식 홈페이지
   websiteUrl: "https://bbangbbangtel.github.io/",
