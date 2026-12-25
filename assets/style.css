@@ -69,7 +69,7 @@ h3{letter-spacing:-.6px}
 .breadcrumbs{font-size:13px;color:var(--muted);margin-bottom:14px}
 .page-hero{padding:40px 0 29px;background:linear-gradient(180deg,#fff,#fbfcff);border-bottom:1px solid var(--line)}
 .page-hero h1{font-size:clamp(28px,3.7vw,42px);margin:7px 0 8px}
-.content-wrap{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:20px;padding:34px 0 56px}
+.content-wrap{display:grid;grid-template-columns:minmax(0,860px);justify-content:center;gap:20px;padding:34px 0 56px}
 .prose{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
 .prose h2{font-size:23px;margin-top:29px}
 .prose h3{font-size:18px;margin-top:22px}
