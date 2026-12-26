@@ -11,14 +11,14 @@ window.BUSINESS_CONFIG = {
   signName: "케이스뱅크",
 
   // 상담 연락처
-  phone: "010-4191-1918",
-  phoneHref: "tel:01041911918",
+  phone: "010-4191-5918",
+  phoneHref: "tel:01041915918",
 
   // 카카오채널
   kakaoUrl: "https://pf.kakao.com/_nQXxdn",
 
   // 매장정보
-  address: "광주통합특별시 광산구 장신로 120 1층 106-1호",
+  address: "전남광주통합특별시 광산구 장신로 120 1층 106-1호",
   hours: "10:00 ~ 22:00 (공휴일 및 연휴 시 변경 가능)",
   parking: "본건물 주차장 (W여성병원 제2주차장)에 주차",
 
