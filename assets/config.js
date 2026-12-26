@@ -26,7 +26,7 @@ window.BUSINESS_CONFIG = {
   websiteUrl: "https://bbangbbangtel.github.io/",
 
   // 대표 공유 이미지
-  ogImage: "https://bbangbbangtel.github.io/assets/og-image.png",
+  ogImage: "https://bbangbbangtel.github.io/assets/og-image.png?v=20261226",
 
 
 };
