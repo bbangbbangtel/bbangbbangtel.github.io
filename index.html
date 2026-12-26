@@ -173,13 +173,31 @@
     .cb-grid{grid-template-columns:1fr}
     .casebank{padding:40px 28px;border-radius:26px}
   }
+  html,body{max-width:100%;overflow-x:clip}
+  img{max-width:100%;height:auto}
+  body{overflow-wrap:break-word}
+  a{overflow-wrap:anywhere}
   @media (max-width:560px){
     body{font-size:16px}
-    .hero{padding:72px 20px 64px}
-    .hero .sub{font-size:17px}
-    section{padding-top:64px}
+    .wrap{padding:0 18px}
+    header.top .in{padding:0 18px;height:60px;gap:12px}
+    .logo{font-size:20px}
+    .btn-open{padding:10px 16px;font-size:14px}
+    .hero{padding:56px 18px 52px}
+    .hero h1{font-size:clamp(46px,14vw,64px)}
+    .hero .sub{font-size:16.5px}
+    .hero .sub br{display:none}
+    .hero-cta .btn{flex:1 1 100%;justify-content:center;min-height:52px}
+    section{padding-top:56px}
     .tiles,.archive{grid-template-columns:1fr}
     .btn{padding:15px 24px}
+    .plan,.step,.tile,.archive a{padding:24px 20px}
+    .plan .price{font-size:30px}
+    .casebank{padding:34px 20px;border-radius:24px;margin-top:56px}
+    .cb-card{padding:20px}
+    .casebank .row .btn{flex:1 1 100%;justify-content:center}
+    .dock a{font-size:14px;padding:13px 2px}
+    footer{margin-top:64px;padding-bottom:100px}
   }
 </style>
 </head>
