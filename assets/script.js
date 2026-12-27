@@ -29,7 +29,7 @@ if (cfg) {
   );
 
   // 전화 / 카카오 상담 버튼
-  if (!document.querySelector('.contact-float')) {
+  if (!document.querySelector('.contact-float, .bb-dock')) {
 
     const wrap = document.createElement('div');
     wrap.className = 'contact-float';

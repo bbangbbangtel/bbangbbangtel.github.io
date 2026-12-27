@@ -1,6 +1,6 @@
 :root{
   --bg:#f6f8fc; --surface:#fff; --text:#152036; --muted:#667189;
-  --brand:#1769e8; --brand2:#12aa91; --line:#e2e8f1; --dark:#101a2e;
+  --brand:#0057e7; --brand2:#1bcfc4; --line:#e2e8f1; --dark:#00205b;
   --shadow:0 12px 32px rgba(24,45,86,.09); --radius:17px;
 }
 *{box-sizing:border-box}
@@ -13,11 +13,11 @@ img{max-width:100%}
 .topbar .container{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
 header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(221,228,239,.9);box-shadow:0 2px 12px rgba(18,36,74,.025)}
 .nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-weight:900;font-size:22px;letter-spacing:-1px;white-space:nowrap;color:#0a1f44}
+.logo{font-weight:900;font-size:22px;letter-spacing:-1px;white-space:nowrap;color:#00205b}
 .logo span{color:var(--brand)}
 .navlinks{display:flex;align-items:center;gap:26px;font-size:15.5px;font-weight:650;color:#33415e}
 .navlinks a:hover{color:var(--brand)}
-.cta{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;background:var(--brand);color:white!important;font-weight:750;box-shadow:0 8px 20px rgba(23,105,232,.28)}
+.cta{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:999px;background:var(--brand);color:white!important;font-weight:750;box-shadow:0 8px 20px rgba(0,87,231,.28)}
 .menu-btn{display:none;border:0;background:#eef3ff;border-radius:9px;padding:8px 10px;font-size:17px}
 .hero{padding:64px 0 52px;background:radial-gradient(circle at 82% 20%,#ddf8f3 0,transparent 24%),radial-gradient(circle at 15% 5%,#e1ebff 0,transparent 25%),linear-gradient(180deg,#fff,#f7f9fc)}
 .hero-grid{display:grid;grid-template-columns:1.16fr .84fr;gap:36px;align-items:center}
@@ -80,7 +80,7 @@ h3{letter-spacing:-.6px}
 .sidebar{display:flex;flex-direction:column;gap:12px}
 .sidebox{background:#fff;border:1px solid var(--line);border-radius:15px;padding:16px;position:sticky;top:82px}
 .sidebox a{display:block;padding:6px 0;color:#33415d;font-size:13.5px}
-footer{background:#0c1427;color:#bcc8dd;padding:35px 0 22px}
+footer{background:#00184a;color:#bcc8dd;padding:35px 0 22px}
 footer .footer-grid{display:grid;grid-template-columns:1.3fr .7fr .7fr;gap:30px}
 footer a{color:#dbe6fb}
 footer small{color:#7f8da8}
@@ -230,3 +230,16 @@ a{overflow-wrap:anywhere}
   .logo{font-size:19px}
   .cta{padding:9px 13px}
 }
+
+/* ── 빵빵통신 확정 로고·캐릭터 (2026-12-27) ── */
+.logo img{display:block}
+.page-hero{background:linear-gradient(115deg,#e4eeff 0%,#e9f8fb 58%,#d3f6f2 100%)}
+.hero-brand{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.page-char{display:block;width:230px;height:auto}
+.must{display:inline-block;margin:4px 0 12px;padding:10px 18px;border-radius:13px;background:#00205b;color:#fff;font-size:17px;font-weight:800;letter-spacing:-.02em}
+footer p b{color:#fff}
+@media(max-width:700px){
+  .hero-brand{grid-template-columns:1fr;gap:18px}
+  .page-char{width:150px;margin:0 auto}
+}
+@media(min-width:701px){.hero-brand .hero-actions .btn{flex:0 0 auto}}
