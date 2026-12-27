@@ -11,8 +11,8 @@ window.BUSINESS_CONFIG = {
   signName: "케이스뱅크",
 
   // 상담 연락처
-  phone: "010-4191-5918",
-  phoneHref: "tel:01041915918",
+  phone: "010-7553-5918",
+  phoneHref: "tel:01075535918",
 
   // 카카오채널
   kakaoUrl: "https://pf.kakao.com/_nQXxdn",
