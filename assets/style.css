@@ -243,3 +243,29 @@ footer p b{color:#fff}
   .page-char{width:150px;margin:0 auto}
 }
 @media(min-width:701px){.hero-brand .hero-actions .btn{flex:0 0 auto}}
+
+/* ── 셀프개통·안면인증 안내 (2026-12-27) ── */
+.prose h2,.prose h3{scroll-margin-top:84px;word-break:keep-all}
+.inl{white-space:nowrap;color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.flow-list{margin:14px 0;padding-left:22px}
+.flow-list li{padding:4px 0}
+.guide{font-size:16.5px;line-height:1.7;word-break:keep-all}
+.guide .notice,.guide table{font-size:15.5px}
+.guide .answer{background:#eaf2fe;border-radius:14px;padding:18px 20px;margin:0 0 8px}
+.guide .answer p{margin:0}
+.guide .answer p+p{margin-top:10px}
+.guide .steps{list-style:none;counter-reset:st;margin:18px 0;padding:0}
+.guide .steps>li{counter-increment:st;position:relative;padding:0 0 22px 52px}
+.guide .steps>li::before{content:counter(st);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center}
+.guide .steps b.t{display:block;font-size:18px;line-height:36px;color:var(--dark)}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}
+.shots figure{margin:0;border:1px solid var(--line);border-radius:14px;padding:16px}
+.shots svg{display:block;width:100%;height:auto}
+.shots figcaption{margin-top:12px;font-size:15.5px;line-height:1.55}
+.shots figcaption b{display:block;color:var(--dark)}
+.guide .warnbox{background:#fff8ec;border-radius:14px;padding:16px 20px;margin:16px 0;color:#6b4e12}
+.guide .warnbox ul{margin:8px 0 0;padding-left:20px}
+.guide td:first-child{font-weight:700;color:var(--dark)}
+@media(max-width:600px){.shots{grid-template-columns:1fr}.shots svg{max-width:240px;margin:0 auto}.guide{font-size:16px}
+.guide .fix thead{display:none}.guide .fix,.guide .fix tbody,.guide .fix tr,.guide .fix td{display:block;width:100%}.guide .fix tr{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:12px 14px}.guide .fix td{border:0;padding:2px 0;font-size:15.5px}}
+@media(max-width:600px){.fit table{display:table;min-width:0;table-layout:auto;font-size:14.5px}.fit th,.fit td{padding:9px 7px;line-height:1.5;word-break:keep-all}.fit th{white-space:nowrap}}

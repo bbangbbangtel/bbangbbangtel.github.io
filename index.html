@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>빵빵통신 · 선불폰 개통 플랫폼 | 케이스뱅크 중고폰 매입 · 광주</title>
-<meta name="description" content="빵빵통신은 선불폰 개통 플랫폼입니다. 본인 명의, 본인확인 후 개통. 개통 방법과 요금제를 확인하고 바로 개통하세요. 케이스뱅크 중고폰 매입 상담.">
+<title>빵빵통신 · 유심 셀프개통 선불폰 개통 플랫폼 | 케이스뱅크 중고폰 매입 · 광주</title>
+<meta name="description" content="빵빵통신은 앤텔레콤 플랫폼에서 유심을 본인이 직접 셀프개통하는 선불폰 개통 플랫폼입니다. 본인 명의, 본인확인 후 개통. 편의점·매장 유심 준비, 안면인증 방법, 요금제를 안내합니다. 케이스뱅크 중고폰 매입 상담.">
 <link rel="canonical" href="https://bbangbbangtel.github.io/">
 <meta property="og:site_name" content="빵빵통신 · 케이스뱅크">
 <meta property="og:title" content="빵빵통신 · 선불폰 개통 플랫폼 | 케이스뱅크 중고폰 매입">
@@ -257,6 +257,27 @@
   .step p b{color:var(--navy)}
   .step .num{background:linear-gradient(135deg,var(--blue),#0c8fb5)}
   footer b{color:var(--navy)}
+  /* 셀프개통 구역 */
+  .self-line{margin:20px 0 0;font-size:20px;line-height:1.5;font-weight:700;color:var(--navy);word-break:keep-all}
+  .self-line b{color:var(--blue)}
+  .self-line + .sub{margin-top:8px}
+  #self,#plans,#how,#situations{scroll-margin-top:60px}
+  .routes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:36px}
+  .route{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);padding:32px 30px;background:#fff;word-break:keep-all}
+  .route .tag{align-self:flex-start;font-size:13.5px;font-weight:800;color:var(--blue);background:#eaf2fe;border-radius:999px;padding:4px 12px}
+  .route h3{margin:16px 0 8px;font-size:22px;line-height:1.35;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+  .route p{margin:0;font-size:16px;color:#43536f}
+  .route ul{margin:18px 0 22px;padding:16px 0 0;border-top:1px solid var(--line);list-style:none;font-size:15.5px;color:#3c4a66}
+  .route li{padding:3px 0}
+  .route li b{color:var(--navy);margin-right:6px}
+  .face-box{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:18px;background:var(--navy);border-radius:var(--radius);padding:32px 30px;word-break:keep-all}
+  .face-box .kicker{font-size:14px;font-weight:800;color:#7fe3dc}
+  .face-box h3{margin:6px 0 8px;font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.03em;color:#fff}
+  .face-box p{margin:0;font-size:16px;color:#c3d3ec;max-width:600px}
+  .face-box .btn{flex:none}
+  .inl{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+  @media (max-width:860px){.routes{grid-template-columns:1fr}.face-box{flex-direction:column;align-items:flex-start}}
+  @media (max-width:560px){.self-line{font-size:18px}.route,.face-box{padding:24px 20px}.face-box .btn{width:100%;justify-content:center}}
   @media (max-width:860px){
     .hero{padding:36px 24px 40px}
     .hero-in{grid-template-columns:1fr auto;gap:24px}
@@ -281,7 +302,9 @@
   <div class="in">
     <a class="logo" href="index.html"><img src="assets/brand/logo.svg" width="121" height="40" alt="빵빵통신"></a>
     <nav>
+      <a href="#self">셀프개통</a>
       <a href="prepaid.html">개통 방법</a>
+      <a href="face-auth.html">안면인증</a>
       <a href="prepaid.html#plans">요금제</a>
       <a href="usedphone.html">중고폰 매입</a>
       
@@ -296,6 +319,7 @@
     <div class="hero-text">
       <h1><img src="assets/brand/logo.svg" width="452" height="150" alt="빵빵통신"><span class="h1-sub">선불폰 개통 플랫폼</span></h1>
       <p class="must">본인 명의, 본인확인 후 개통</p>
+      <p class="self-line">앤텔레콤 플랫폼에서 <b>내 유심을 내가 직접</b> 셀프개통</p>
       <p class="sub">미납·정지, 새 번호, 인증서가 없는 경우까지.<br>
       내 상황에 맞는 개통 방법을 확인하고, 바로 개통하세요.</p>
       <div class="hero-cta">
@@ -310,8 +334,41 @@
 
 <div class="wrap">
 
+<!-- 셀프개통 : 빵빵통신의 핵심 -->
+<section id="self" class="plans-sec">
+  <div class="sec-head">
+    <span class="kicker">유심 셀프개통</span>
+    <h2>유심만 있으면 내가 직접 개통합니다</h2>
+    <p>빵빵통신은 앤텔레콤(N플랫폼)의 온라인 개통 화면을 이용합니다. 유심을 준비한 뒤 휴대폰이나 PC에서 본인이 직접 신청하면 됩니다. 유심을 구하는 길은 두 가지입니다.</p>
+  </div>
+  <div class="routes">
+    <div class="route">
+      <span class="tag">혼자 개통할 때</span>
+      <h3>편의점에서 유심 구입</h3>
+      <p>가까운 편의점에서 통신망에 맞는 유심을 사고, 집에서 온라인으로 셀프개통합니다.</p>
+      <ul><li><b>KT망</b> KT 바로유심</li><li><b>LG U+망</b> 모두의유심 원칩</li></ul>
+      <a class="btn-plan" href="prepaid.html#sim">유심 파는 곳 보기</a>
+    </div>
+    <div class="route">
+      <span class="tag">매장에 올 때</span>
+      <h3>매장에 앤텔레콤 유심 준비</h3>
+      <p>유심을 따로 사지 않고 오셔도 됩니다. 광주 광산구 케이스뱅크 매장에 앤텔레콤 유심이 있습니다.</p>
+      <ul><li><b>위치</b> 장신로 120 1층 106-1호</li><li><b>시간</b> 10:00~22:00 (공휴일·연휴 변경 가능)</li></ul>
+      <a class="btn-plan" href="tel:01075535918">방문 전 전화하기</a>
+    </div>
+  </div>
+  <div class="face-box">
+    <div>
+      <span class="kicker">가장 많이 막히는 단계</span>
+      <h3>안면인증, 미리 보고 시작하세요</h3>
+      <p>신분증 사진과 지금 내 얼굴을 비교하는 단계입니다. 여는 방법, 촬영 요령, 안 될 때 해결법을 따로 정리했습니다.</p>
+    </div>
+    <a class="btn btn-white" href="face-auth.html">안면인증 자세히 보기</a>
+  </div>
+</section>
+
 <!-- 요금제 카드 : 메인 주인공 -->
-<section id="plans" class="plans-sec">
+<section id="plans">
   <div class="sec-head">
     <span class="kicker">선불 요금제</span>
     <h2>요금제부터 고르세요</h2>
@@ -333,12 +390,12 @@
     <div class="step">
       <span class="num">1</span>
       <h3>유심 준비</h3>
-      <p>개통할 통신망(KT망·LG U+망)을 먼저 정하고, 그 망에 맞는 유심을 준비합니다. 순서를 바꾸면 유심을 다시 사야 할 수 있습니다.</p>
+      <p>개통할 통신망(KT망·LG U+망)을 먼저 정하고, 그 망에 맞는 유심을 편의점이나 매장에서 준비합니다. 순서를 바꾸면 유심을 다시 사야 할 수 있습니다.</p>
     </div>
     <div class="step">
       <span class="num">2</span>
       <h3>개통 신청</h3>
-      <p><b>본인 명의, 본인확인 후 개통</b>합니다. 본인인증 후 웹·앱에서 신청합니다. 신규가입 접수는 08:00~21:50, 번호이동은 10:00~19:50입니다.</p>
+      <p><b>본인 명의, 본인확인 후 개통</b>합니다. 웹·앱에서 <a class="inl" href="face-auth.html">안면인증</a>과 간편인증을 마치고 신청합니다. 신규가입 접수는 08:00~21:50, 번호이동은 10:00~19:50입니다.</p>
     </div>
     <div class="step">
       <span class="num">3</span>
