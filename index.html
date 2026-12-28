@@ -294,6 +294,17 @@
     .sec-row{gap:10px}
     .sec-char{width:88px;margin-bottom:-26px}
   }
+  /* 모바일 메뉴(☰) */
+  .menu-btn{display:none}
+  @media (max-width:860px){
+    header.top .btn-open{margin-left:auto}
+    .menu-btn{display:flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;padding:0;
+      border:0;border-radius:12px;background:#eef3ff;color:var(--navy);font-size:20px;line-height:1;cursor:pointer}
+    header.top nav.open{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;
+      left:18px;right:18px;top:calc(100% + 6px);margin:0;padding:8px;background:#fff;
+      border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}
+    header.top nav.open a{display:flex;align-items:center;min-height:50px;padding:0 14px;font-size:17px;font-weight:700;color:var(--navy)}
+  }
 </style>
 </head>
 <body>
@@ -301,7 +312,7 @@
 <header class="top">
   <div class="in">
     <a class="logo" href="index.html"><img src="assets/brand/logo.svg" width="121" height="40" alt="빵빵통신"></a>
-    <nav>
+    <nav id="topmenu">
       <a href="#self">셀프개통</a>
       <a href="prepaid.html">개통 방법</a>
       <a href="face-auth.html">안면인증</a>
@@ -310,6 +321,7 @@
       
     </nav>
     <a class="btn-open" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a>
+    <button class="menu-btn" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="topmenu">☰</button>
   </div>
 </header>
 
@@ -466,5 +478,15 @@
   <a class="primary" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a>
 </nav>
 
+<script>
+(function(){
+  var btn=document.querySelector('.menu-btn'),nav=document.getElementById('topmenu');
+  function set(open){nav.classList.toggle('open',open);btn.setAttribute('aria-expanded',open)}
+  btn.addEventListener('click',function(){set(!nav.classList.contains('open'))});
+  document.addEventListener('click',function(e){
+    if(!btn.contains(e.target)&&(!nav.contains(e.target)||e.target.closest('a')))set(false);
+  });
+})();
+</script>
 </body>
 </html>
