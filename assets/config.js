@@ -15,7 +15,7 @@ window.BUSINESS_CONFIG = {
   phoneHref: "tel:01075535918",
 
   // 카카오채널
-  kakaoUrl: "https://pf.kakao.com/_nQXxdn",
+  kakaoUrl: "https://pf.kakao.com/_xkvzXn",
 
   // 매장정보
   address: "전남광주통합특별시 광산구 장신로 120 1층 106-1호",
