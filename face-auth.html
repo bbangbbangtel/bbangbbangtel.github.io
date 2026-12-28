@@ -33,7 +33,7 @@
    "name": "유심 셀프개통 안면인증 방법과 안 될 때 해결법 · 빵빵통신",
    "description": "선불폰 유심을 셀프개통할 때 거치는 안면인증 방법을 순서대로 안내합니다. 준비물, 촬영 요령, 카메라가 안 켜질 때, 계속 실패할 때 대체 방법까지. 본인 명의, 본인확인 후 개통.",
    "inLanguage": "ko",
-   "dateModified": "2026-12-27",
+   "dateModified": "2026-12-28",
    "isPartOf": {
     "@type": "WebSite",
     "name": "빵빵통신",
@@ -141,7 +141,24 @@
  ]
 }
 </script>
-<style>.bb-dock{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:999;display:flex;gap:4px;background:rgba(0,32,91,.94);backdrop-filter:blur(14px);border-radius:999px;padding:6px;box-shadow:0 18px 40px rgba(0,32,91,.35);width:min(520px,calc(100% - 28px));font-family:inherit}.bb-dock a{flex:1;text-align:center;padding:13px 6px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;color:#dbe6f7;white-space:nowrap}.bb-dock a.primary{background:#0057e7;color:#fff}body{padding-bottom:104px}</style>
+<style>.bb-dock{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:999;display:flex;gap:4px;background:rgba(0,32,91,.94);backdrop-filter:blur(14px);border-radius:999px;padding:6px;box-shadow:0 18px 40px rgba(0,32,91,.35);width:min(520px,calc(100% - 28px));font-family:inherit}.bb-dock a{flex:1;text-align:center;padding:13px 6px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15px;color:#dbe6f7;white-space:nowrap}.bb-dock a.primary{background:#0057e7;color:#fff}body{padding-bottom:104px}.vguide{margin:26px 0 34px;padding:34px 26px 30px;border-radius:22px;background:linear-gradient(115deg,#e4eeff 0%,#e9f8fb 58%,#d3f6f2 100%)}
+.vguide .kick{margin:0;text-align:center;font-weight:800;font-size:15px;color:#0057e7}
+.prose .vguide h2{margin:8px 0 10px;text-align:center;font-size:clamp(25px,4.2vw,36px);line-height:1.32;letter-spacing:-.035em;color:#00205b}
+.vguide h2 em{font-style:normal;color:#0057e7}
+.vguide .sub{margin:0;text-align:center;color:#43536f}
+.vgrid{display:grid;grid-template-columns:230px 1fr;gap:34px;align-items:center;margin-top:26px}
+.vgrid>div{min-width:0}
+.phone{width:230px;margin:0 auto;padding:8px;border-radius:32px;background:#00205b;box-shadow:0 18px 40px rgba(0,32,91,.24)}
+.phone video{display:block;width:100%;aspect-ratio:540/1170;border-radius:25px;background:#fff}
+.vcap{margin:12px 0 0!important;text-align:center;font-size:13.5px;line-height:1.5;color:#43536f}
+.vsteps{list-style:none;margin:0;padding:0;counter-reset:v}
+.vsteps li{counter-increment:v;position:relative;margin:0 0 8px;padding:12px 14px 12px 50px;border-radius:13px;background:#fff;font-size:15.5px;line-height:1.5}
+.vsteps li::before{content:counter(v);position:absolute;left:14px;top:12px;width:24px;height:24px;border-radius:50%;background:#0057e7;color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+.vsteps li.key{background:#00205b;color:#fff}.vsteps li.key::before{background:#1bcfc4;color:#00205b}
+.vnote{margin:14px 0 0!important;font-size:15px;color:#33415e}
+.vbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.vbtns .btn{flex:1 1 auto;min-height:48px}
+@media(max-width:760px){.vguide{margin:20px -10px 28px;padding:26px 16px 22px}.vgrid{grid-template-columns:1fr;gap:22px}}
+</style>
 </head>
 <body>
 <!-- 상단 안내 -->
@@ -197,6 +214,7 @@
     <p class="lead">셀프개통에서 가장 많이 막히는 단계입니다. 준비물부터 촬영 요령, 안 될 때 해결법까지 순서대로 보고 따라 하세요.</p>
     <div class="hero-actions">
       <a class="btn primary" href="#steps">순서대로 따라 하기</a>
+      <a class="btn" href="#scroll">버튼이 안 보일 때 (영상)</a>
       <a class="btn" href="#fix">안 될 때 해결법</a>
     </div>
   </div><img class="page-char" src="assets/brand/char-jump.webp" width="348" height="460" alt="뛰어오르는 빵빵통신 캐릭터"></div></div>
@@ -209,6 +227,29 @@
 <p><b>안면인증은 신분증 사진과 지금 내 얼굴이 같은 사람인지 확인하는 단계입니다.</b> 실물 주민등록증이나 운전면허증, 카메라가 되는 휴대폰만 있으면 할 수 있습니다.</p>
 <p>보이스피싱과 명의도용 개통을 막기 위해 2026년 7월 6일부터 휴대폰을 개통할 때 시행하고 있습니다.</p>
 </div>
+
+<section class="vguide" id="scroll">
+<p class="kick">안면인증에서 자주 막히는 곳</p>
+<h2>신원확인 버튼이 안 보이면<br>화면을 <em>아래로 내려보세요</em></h2>
+<p class="sub">버튼은 화면 맨 아래에 있습니다.</p>
+<div class="vgrid">
+<div>
+<div class="phone"><video src="assets/video/face-auth-scroll.mp4" poster="assets/video/face-auth-scroll.jpg" width="540" height="1170" controls muted loop playsinline preload="metadata" aria-label="안면인증 화면에서 브라우저에서 신원확인 버튼을 찾는 방법 시연 영상"></video></div>
+<p class="vcap">실제 신청 화면 · KT 선택 기준 · 20초</p>
+</div>
+<div>
+<ol class="vsteps">
+<li><b>안면인증 바로 열기</b>를 누릅니다</li>
+<li><b>실물신분증 촬영</b>을 고릅니다</li>
+<li><b>지금 쓰는 통신사</b>를 고르고 PASS 앱 실행을 누릅니다</li>
+<li>앱으로 이동할지 묻는 창에서 <b>취소</b>를 누릅니다</li>
+<li class="key">화면을 <b>맨 아래로 내려</b> ‘브라우저에서 신원확인’을 누릅니다</li>
+</ol>
+<p class="vnote"><b>LG U+</b>는 취소를 누르지 않아도 버튼이 처음부터 나옵니다. 그래도 화면 아래쪽에 있으니 내려서 확인하세요.</p>
+<div class="vbtns"><a class="btn primary" href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener">셀프개통 바로가기</a><a class="btn" href="https://pf.kakao.com/_xkvzXn" target="_blank" rel="noopener">안 되면 카카오 상담</a></div>
+</div>
+</div>
+</section>
 
 <h2 id="ready">시작하기 전에 준비할 것</h2>
 <ul>
@@ -261,6 +302,7 @@
 <tbody>
 <tr><td>카메라 화면이 검게 나와요</td><td>안드로이드 크롬은 오른쪽 위 점 세 개 → 설정 → 사이트 설정 → 카메라에서 허용으로 바꿉니다. 그래도 안 되면 휴대폰 설정 → 애플리케이션 → 크롬 → 권한에서 카메라를 허용합니다. 아이폰은 설정 → 앱 → Safari → 카메라를 확인하세요.</td></tr>
 <tr><td>버튼을 눌러도 화면이 안 열려요</td><td>카카오톡이나 다른 앱 안에서 열린 화면일 수 있습니다. 크롬이나 사파리에서 신청 페이지를 다시 여세요.</td></tr>
+<tr><td>신원확인 버튼이 안 보여요</td><td>화면 맨 아래에 있습니다. PASS 앱으로 이동할지 묻는 창에서 취소를 누른 뒤 아래로 내려 ‘브라우저에서 신원확인’을 누르세요. <a class="inl" href="#scroll">영상으로 보기</a></td></tr>
 <tr><td>신분증이 인식되지 않아요</td><td>조명이 비쳐 하얗게 번진 곳이 없는지 봅니다. 케이스에서 꺼내고, 렌즈를 닦고, 조금 떨어져 초점이 맞은 뒤 찍습니다.</td></tr>
 <tr><td>얼굴이 일치하지 않는다고 나와요</td><td>창문이나 조명을 등지지 말고 마주 봅니다. 안경, 모자, 마스크를 벗고 앞머리를 넘긴 뒤 다시 합니다. 신분증 사진이 오래됐다면 아래 대체 방법을 확인하세요.</td></tr>
 <tr><td>QR코드가 만료됐다고 나와요</td><td>유효 시간이 짧을 수 있습니다. 신청 화면에서 QR코드를 새로 띄우고 바로 스캔합니다.</td></tr>
@@ -318,7 +360,7 @@
 <a class="btn" href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener">선불폰 셀프개통하기</a>
 </div>
 
-<p class="muted" style="font-size:14px">2026년 12월 27일 정리. 제도와 신청 화면은 바뀔 수 있으니 최종 조건은 앤텔레콤 신청 화면의 안내를 따르세요.</p>
+<p class="muted" style="font-size:14px">2026년 12월 28일 정리. 제도와 신청 화면은 바뀔 수 있으니 최종 조건은 앤텔레콤 신청 화면의 안내를 따르세요.</p>
 
 </article>
 </div>
@@ -363,6 +405,17 @@
 <script src="assets/script.js?v=20261227b"></script>
 
 
+<script>
+(function(){
+  var v=document.querySelector('.phone video');
+  if(!v||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var auto=true;
+  new IntersectionObserver(function(e){
+    if(e[0].isIntersecting){if(auto){var p=v.play();if(p)p.catch(function(){})}}
+    else{auto=!v.paused||v.currentTime===0;v.pause()}
+  },{threshold:.5}).observe(v);
+})();
+</script>
 </body>
 
 </html>
