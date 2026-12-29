@@ -166,7 +166,7 @@
 
   /* ── 케이스뱅크 ─────────────────────── */
   .casebank{margin-top:84px;background:var(--navy);border-radius:32px;
-    padding:56px;color:#dbe6f7}
+    padding:56px;color:#dbe6f7;word-break:keep-all}
   .casebank .kicker{font-size:14px;font-weight:800;color:#7fb0f5;letter-spacing:.04em}
   .casebank h2{margin:10px 0 0;font-size:clamp(28px,4vw,38px);font-weight:850;
     letter-spacing:-.035em;color:#fff;line-height:1.3}
@@ -176,6 +176,7 @@
     border-radius:20px;padding:26px}
   .cb-card h3{margin:0 0 8px;font-size:17.5px;font-weight:800;color:#fff}
   .cb-card p{margin:0;font-size:15px;line-height:1.7;color:#b9cbe8}
+  .cb-card p b{color:#fff;margin-right:4px}
   .casebank .warn{margin-top:22px;font-size:15px;color:#a9bede}
   .casebank .warn b{color:#ffd98a}
   .casebank .row{margin-top:30px;display:flex;gap:12px;flex-wrap:wrap}
@@ -275,9 +276,17 @@
   .face-box h3{margin:6px 0 8px;font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.03em;color:#fff}
   .face-box p{margin:0;font-size:16px;color:#c3d3ec;max-width:600px}
   .face-box .btn{flex:none}
+  /* 간편인증서 안내 */
+  .cert-box{margin-top:18px;background:#eaf2fe;border-radius:var(--radius);padding:32px 30px;word-break:keep-all}
+  .cert-box .kicker{font-size:14px;font-weight:800;color:var(--blue)}
+  .cert-box h3{margin:6px 0 8px;font-size:24px;line-height:1.35;font-weight:800;letter-spacing:-.03em;color:var(--navy)}
+  .cert-box p{margin:0;font-size:16px;color:#43536f}
+  .cert-box p b{color:var(--navy)}
+  .certs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0;padding:0;list-style:none}
+  .certs li{background:#fff;border:1px solid #cfdff8;border-radius:999px;padding:8px 18px;font-size:16px;font-weight:800;color:var(--navy)}
   .inl{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px}
   @media (max-width:860px){.routes{grid-template-columns:1fr}.face-box{flex-direction:column;align-items:flex-start}}
-  @media (max-width:560px){.self-line{font-size:18px}.route,.face-box{padding:24px 20px}.face-box .btn{width:100%;justify-content:center}}
+  @media (max-width:560px){.self-line{font-size:18px}.route,.face-box,.cert-box{padding:24px 20px}.face-box .btn{width:100%;justify-content:center}}
   @media (max-width:860px){
     .hero{padding:36px 24px 40px}
     .hero-in{grid-template-columns:1fr auto;gap:24px}
@@ -369,6 +378,13 @@
       <a class="btn-plan" href="tel:01075535918">방문 전 전화하기</a>
     </div>
   </div>
+  <div class="cert-box" id="cert">
+    <span class="kicker">신청 전에 꼭 확인</span>
+    <h3>간편인증서가 준비되어 있어야 개통됩니다</h3>
+    <p>아래 중 <b>본인 명의로 쓰고 있는 인증서 하나</b>면 됩니다.</p>
+    <ul class="certs"><li>카카오</li><li>토스</li><li>PASS</li><li>신한은행</li><li>KB국민은행</li></ul>
+    <p>준비된 인증서가 없다면 신청하기 전에 먼저 문의해 주세요. <a class="inl" href="tel:01075535918">전화 문의</a> · <a class="inl" href="https://pf.kakao.com/_xkvzXn">카카오 문의</a></p>
+  </div>
   <div class="face-box">
     <div>
       <span class="kicker">가장 많이 막히는 단계</span>
@@ -428,7 +444,7 @@
   <div class="tiles">
     <a class="tile" href="prepaid.html#situations"><h3>미납·정지 중이에요</h3><p>정지 상태에서도 새 번호 신청이 가능한 경우가 있습니다.</p></a>
     <a class="tile" href="prepaid.html#situations"><h3>새 번호가 필요해요</h3><p>유심과 본인인증 수단만 준비하면 신청할 수 있습니다.</p></a>
-    <a class="tile" href="prepaid.html#situations"><h3>인증서가 없어요</h3><p>간편인증 가능 여부부터 확인하세요.</p></a>
+    <a class="tile" href="prepaid.html#situations"><h3>인증서가 없어요</h3><p>간편인증서가 있어야 개통됩니다. 없다면 먼저 문의해 주세요.</p></a>
     <a class="tile" href="prepaid.html#situations"><h3>유심을 샀어요</h3><p>유심의 통신망이 신청하려는 망과 맞는지 먼저 확인하세요.</p></a>
     <a class="tile" href="prepaid.html#situations"><h3>직권해지됐어요</h3><p>기존 번호 재사용과 새 번호 신청은 별도 확인이 필요합니다.</p></a>
     <a class="tile" href="prepaid.html#situations"><h3>신용 문제로 걱정돼요</h3><p>신용 문제와 통신요금 미납은 구분해서 상담합니다.</p></a>
@@ -441,13 +457,13 @@
 
 <!-- 케이스뱅크 중고폰 매입 -->
 <div class="casebank" id="casebank">
-  <span class="kicker">케이스뱅크</span>
-  <h2>안 쓰는 휴대폰,<br>중고폰 매입 상담</h2>
-  <p class="lead">기종과 상태를 알려 주시면 매입 가능 여부부터 확인합니다. 매장에서 검수 후 조건을 안내해 드립니다.</p>
+  <span class="kicker">케이스뱅크 중고폰 매입</span>
+  <h2>깨진 폰도 매입합니다</h2>
+  <p class="lead">액정이나 뒷판이 깨졌다고 서랍에 넣어 두지 마세요. 상태 좋은 폰과 새 폰도 매입합니다.</p>
   <div class="cb-grid">
     <div class="cb-card">
-      <h3>매입 상담 순서</h3>
-      <p>전화·카카오로 기종과 상태를 먼저 알려 주세요. 방문하시면 기기 검수 후 매입 조건을 안내합니다.</p>
+      <h3>견적은 이렇게 나옵니다</h3>
+      <p><b>1차 매장 안내</b> 기종과 상태를 보고 대략적인 금액을 알려 드립니다.<br><b>2차 전문업체 견적</b> 전문 중고업체의 견적을 받아 그 금액으로 매입합니다.</p>
     </div>
     <div class="cb-card">
       <h3>팔기 전에 확인할 것</h3>
