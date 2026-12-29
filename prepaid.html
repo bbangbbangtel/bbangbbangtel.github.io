@@ -125,6 +125,7 @@ body{background:#fff}
 .how .bar{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:18px;padding:28px 30px;border-radius:24px;background:#f5f8fd}
 .how .bar p{margin-top:6px;font-size:15.5px;color:#5a6780}
 .how .bar .btn{flex:none;border-color:var(--brand);color:var(--brand)}
+.how .bar-btns{display:flex;flex:none;gap:10px}
 /* 순서 */
 .how .head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
 .how .head-char{flex:none;width:130px;height:auto;margin-bottom:20px}
@@ -203,6 +204,7 @@ body{background:#fff}
   .how .plans td:nth-child(n+3)::before{content:attr(data-l);display:inline-block;width:78px;color:#5a6780}
   .how .folds.two,.how .hours,.how .afters{grid-template-columns:1fr}
   .how .bar,.how .face{flex-direction:column;align-items:stretch}
+  .how .bar-btns .btn{flex:1;padding:14px 10px}
 }
 @media(max-width:600px){
   .container{width:calc(100% - 36px)}
@@ -640,6 +642,13 @@ body{background:#fff}
       <dl><div><dt>KT망</dt><dd>*147359*682*</dd></div><div><dt>LG U+망</dt><dd>#5487587#682#</dd></div><div><dt>IMEI 확인</dt><dd>*#06#</dd></div></dl>
       <p>상담할 때 IMEI를 알려 주시면 원인을 빨리 찾을 수 있습니다.</p>
     </div>
+  </div>
+  <div class="bar" id="charge">
+    <div>
+      <h3>충전이 번거로우면 대신 해 드립니다</h3>
+      <p>전화나 카카오로 문의해 주시면 요금 충전도 해 드립니다.</p>
+    </div>
+    <div class="bar-btns"><a class="btn" href="tel:01075535918">전화 문의</a><a class="btn" href="https://pf.kakao.com/_xkvzXn" target="_blank" rel="noopener">카카오 문의</a></div>
   </div>
 </section>
 
