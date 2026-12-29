@@ -220,6 +220,25 @@ body{background:#fff}
   .how .checks>div{padding:13px 0;gap:10px}
   .how .checks dt{width:78px}
 }
+/* 실제 매입 파손 사례 */
+.how .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 18px}
+.how .cases figure{margin:0}
+.how .cases img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;background:#f5f8fd}
+.how .cases figcaption{padding:14px 4px 0;font-size:15.5px;line-height:1.55;color:#5a6780}
+.how .cases b{display:block;font-size:19px;line-height:1.4;font-weight:800;letter-spacing:-.02em;color:var(--dark)}
+.how .bar{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:36px;padding:28px 30px;border-radius:24px;background:#eaf2fe}
+.how .bar p{margin-top:6px;font-size:15.5px;color:#43536f}
+.how .bar .btn{flex:none;border-color:var(--brand);color:var(--brand)}
+.how .bar-btns{display:flex;flex:none;gap:10px}
+@media(max-width:860px){.how .cases{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.how .bar{flex-direction:column;align-items:stretch}.how .bar-btns .btn{flex:1;padding:14px 10px}}
+@media(max-width:600px){
+  .how .cases{gap:24px 12px}
+  .how .cases img{border-radius:18px}
+  .how .cases figcaption{padding:10px 2px 0;font-size:14.5px;line-height:1.5}
+  .how .cases b{font-size:17px}
+  .how .bar{margin-top:28px;padding:22px 20px;border-radius:20px}
+}
 </style></head>
 
 
@@ -288,7 +307,7 @@ body{background:#fff}
 <div class="container">
 
 <nav class="jump" aria-label="이 페이지 바로가기">
-  <a href="#buy">매입하는 폰</a><a href="#order">매입 순서</a><a href="#price">금액 기준</a><a href="#before">팔기 전 준비</a><a href="#check">중고폰 살 때</a><a href="#faq">자주 묻는 질문</a>
+  <a href="#buy">매입하는 폰</a><a href="#cases">파손 사례</a><a href="#order">매입 순서</a><a href="#price">금액 기준</a><a href="#before">팔기 전 준비</a><a href="#check">중고폰 살 때</a><a href="#faq">자주 묻는 질문</a>
 </nav>
 
 <!-- 매입하는 폰 -->
@@ -303,6 +322,30 @@ body{background:#fff}
     <div><h3>새 폰</h3><p>사용하지 않은 새 휴대폰</p></div>
   </div>
   <p class="fine">전원이 켜지지 않는 폰은 기종과 고장 상태에 따라 다르니 먼저 문의해 주세요.</p>
+</section>
+
+<!-- 실제 매입 파손 사례 -->
+<section class="sec" id="cases">
+  <div class="head">
+    <span class="kicker">실제 매입 파손 사례</span>
+    <h2>이런 폰도 버리지 마세요</h2>
+    <p>매장에서 직접 찍은 사진입니다. 금액은 모델과 파손 정도에 따라 달라집니다.</p>
+  </div>
+  <div class="cases">
+    <figure><img src="assets/usedphone/front.webp" width="880" height="1100" alt="앞유리 여러 곳이 깨진 휴대폰" loading="lazy"><figcaption><b>액정 깨짐</b>앞유리 여러 군데가 깨지고 금이 간 폰</figcaption></figure>
+    <figure><img src="assets/usedphone/back.webp" width="880" height="1100" alt="뒷유리 전체에 금이 간 흰색 휴대폰" loading="lazy"><figcaption><b>뒷판 깨짐</b>뒷유리 전체에 금이 간 폰</figcaption></figure>
+    <figure><img src="assets/usedphone/flip.webp" width="880" height="1100" alt="바깥 유리가 깨진 플립형 휴대폰" loading="lazy"><figcaption><b>폴더블 겉유리 깨짐</b>플립·폴드 바깥쪽 유리가 깨진 폰</figcaption></figure>
+    <figure><img src="assets/usedphone/screen.webp" width="880" height="1100" alt="화면 절반이 나오지 않고 검은 멍이 번진 휴대폰" loading="lazy"><figcaption><b>화면 백화·줄</b>화면이 일부만 나오고 줄과 멍이 생긴 폰</figcaption></figure>
+    <figure><img src="assets/usedphone/spot.webp" width="880" height="1100" alt="파란 화면 가장자리에 검은 멍이 생긴 휴대폰" loading="lazy"><figcaption><b>화면 검은 멍</b>모서리가 깨지면서 멍이 번진 폰</figcaption></figure>
+    <figure><img src="assets/usedphone/burn.webp" width="880" height="1100" alt="켜진 화면에 잔상이 남은 휴대폰" loading="lazy"><figcaption><b>화면 잔상</b>화면에 얼룩처럼 자국이 남은 폰</figcaption></figure>
+  </div>
+  <div class="bar">
+    <div>
+      <h3>내 폰도 될까 싶으면 먼저 물어보세요</h3>
+      <p>기종과 깨진 상태를 알려 주시면 됩니다. 정확한 금액은 실제 폰을 보고 안내해 드립니다.</p>
+    </div>
+    <div class="bar-btns"><a class="btn" href="tel:01075535918">전화 문의</a><a class="btn" href="https://pf.kakao.com/_xkvzXn" target="_blank" rel="noopener">카카오 문의</a></div>
+  </div>
 </section>
 
 <!-- 매입 순서 -->
