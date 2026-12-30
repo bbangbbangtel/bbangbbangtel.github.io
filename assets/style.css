@@ -221,8 +221,6 @@ a{overflow-wrap:anywhere}
   .table-scroll{max-width:100%}
   .callout{padding:22px 18px}
   .callout .btn{width:100%}
-  footer{padding-bottom:110px}
-  .bb-dock a{font-size:14px!important;padding:13px 2px!important}
 }
 @media(max-width:380px){
   .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
