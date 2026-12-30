@@ -68,7 +68,7 @@
   html{scroll-behavior:smooth}
   body{margin:0;background:#fff;color:var(--ink);
     font-family:Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
-    font-size:17px;line-height:1.75;letter-spacing:-.01em;padding-bottom:104px;
+    font-size:17px;line-height:1.75;letter-spacing:-.01em;
     -webkit-font-smoothing:antialiased}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
@@ -197,15 +197,6 @@
   footer .flogo{font-size:18px;font-weight:900;color:var(--navy);letter-spacing:-.03em}
   footer .flogo span{color:var(--blue)}
 
-  /* ── 하단 상담 바 ───────────────────── */
-  .dock{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:40;
-    display:flex;gap:4px;background:rgba(10,31,68,.94);backdrop-filter:blur(14px);
-    border-radius:999px;padding:6px;box-shadow:0 18px 40px rgba(10,31,68,.35);
-    width:min(520px,calc(100% - 28px))}
-  .dock a{flex:1;text-align:center;padding:13px 6px;border-radius:999px;
-    font-weight:700;font-size:15px;color:#dbe6f7;white-space:nowrap}
-  .dock a.primary{background:var(--blue);color:#fff}
-
   @media (max-width:860px){
     header.top nav{display:none}
     .steps,.plans{grid-template-columns:1fr}
@@ -236,8 +227,7 @@
     .casebank{padding:34px 20px;border-radius:24px;margin-top:56px}
     .cb-card{padding:20px}
     .casebank .row .btn{flex:1 1 100%;justify-content:center}
-    .dock a{font-size:14px;padding:13px 2px}
-    footer{margin-top:64px;padding-bottom:100px}
+    footer{margin-top:64px;padding-bottom:32px}
   }
   /* ── 빵빵통신 확정 로고·캐릭터 (2026-12-27) ── */
   .logo img,.flogo img{display:block}
@@ -487,12 +477,6 @@
 </footer>
 
 </div>
-
-<nav class="dock">
-  <a href="tel:01075535918">전화 상담</a>
-  <a href="https://pf.kakao.com/_xkvzXn">카카오 상담</a>
-  <a class="primary" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a>
-</nav>
 
 <script>
 (function(){
