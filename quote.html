@@ -152,7 +152,7 @@ body.qt{background:#fff}
     </button>
 
 
-    <nav class="navlinks"><a href="prepaid.html">개통 방법</a><a href="face-auth.html">안면인증</a><a href="prepaid.html#plans">요금제</a><a href="usedphone.html">중고폰 매입</a><a href="quote.html">내 폰 견적</a><a class="cta" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></nav>
+    <nav class="navlinks"><a href="prepaid.html">개통 방법</a><a href="face-auth.html">안면인증</a><a href="prepaid.html#plans">요금제</a><a href="usedphone.html">중고폰 매입</a><a href="quote.html">중고폰 견적</a><a class="cta" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></nav>
 
   </div>
 
@@ -211,15 +211,15 @@ body.qt{background:#fff}
     <button type="button" class="opt pic" data-v="1"><img src="assets/usedphone/front.webp" alt="" loading="lazy"><span>깨졌어요<small>실금도 포함</small></span></button></div></div>
   <div class="ask"><h3>화면은 잘 나오나요?</h3><div class="opts three" data-k="lcd">
     <button type="button" class="opt pic" data-v="ok"><svg viewBox="0 0 160 118" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="118" fill="#dfe8f5"/><rect x="50" y="12" width="60" height="130" rx="10" fill="#33415e"/><rect x="54" y="16" width="52" height="126" rx="7" fill="#8fbcff"/></svg><span>깨끗해요</span></button>
-    <button type="button" class="opt pic" data-v="bad"><img src="assets/usedphone/spot.webp" alt="" loading="lazy"><span>잔상·멍·줄<small>터치 불량도 포함</small></span></button>
+    <button type="button" class="opt pic" data-v="bad"><img src="assets/usedphone/spot.webp" alt="" loading="lazy"><span>LCD파손<small>잔상이 보임·멍·줄·터치 불량</small></span></button>
     <button type="button" class="opt pic" data-v="off"><img src="assets/usedphone/screen.webp" alt="" loading="lazy"><span><i id="offT" style="font-style:normal">안 나와요</i><small id="offS">화면이 거의 안 보여요</small></span></button></div>
-    <p class="hint">흰 화면을 띄워 보면 잔상이 잘 보입니다.</p></div>
+    <p class="hint">흰 화면을 띄워 보세요. 잔상이 조금이라도 보이면 LCD파손으로 골라 주세요.</p></div>
   <div class="ask" id="batAsk"><h3>배터리 성능은 몇 %인가요?</h3>
     <div class="bat"><output id="batO" for="batI">?</output><input type="range" id="batI" min="60" max="100" value="100" aria-label="배터리 성능 퍼센트"></div>
     <label class="check"><input type="checkbox" id="batX"> 잘 모르겠어요</label>
     <p class="hint">설정 &gt; 배터리 &gt; 배터리 성능 상태에 나옵니다.</p></div>
   <div class="ask"><h3>해당되는 것을 모두 눌러 주세요</h3><div class="row" id="more">
-    <button type="button" class="chip" data-f="back">뒷면 깨짐</button><button type="button" class="chip" data-f="camSpot">카메라멍 (사진에 점·얼룩)</button><button type="button" class="chip" data-f="camBroken">카메라 깨짐·고장</button>
+    <button type="button" class="chip" data-f="back">뒷면 깨짐</button><button type="button" class="chip" data-f="camSpot">카메라멍 (사진에 점·얼룩)</button><button type="button" class="chip" data-f="camBroken">카메라 깨짐·고장·초점불량</button>
     <button type="button" class="chip" data-f="lift">화면·뒷판 들뜸</button><button type="button" class="chip" data-f="penMissing">펜 없음·고장</button><button type="button" class="chip" data-f="bio">지문·얼굴인식 안 됨</button>
     <button type="button" class="chip" data-f="wifi">와이파이·통화 안 됨</button><button type="button" class="chip" data-f="sound">마이크·스피커·충전 이상</button><button type="button" class="chip" data-f="repair">사설 수리한 적 있음</button><button type="button" class="chip" data-f="none">해당 없음</button></div></div>
   </div>
@@ -309,7 +309,7 @@ function call(body){
 var M=[],day='',brand='apple',group='',m=null,shown=false,seq=0;
 var S={storage:null,power:null,look:null,crack:null,lcd:null,reset:null,battery:null,batX:false,f:{}};
 var SHOTS=[['front','앞면','화면 켠 채로'],['back','뒷면','카메라까지'],['dmg','찍히거나 깨진 곳','가까이'],['bat','배터리 성능','설정 화면'],['x1','더 올리기',''],['x2','더 올리기','']],files={};
-var F={back:'뒷면 깨짐',camSpot:'카메라멍',camBroken:'카메라 고장',lift:'들뜸',penMissing:'펜 없음',bio:'지문·얼굴인식 안 됨',wifi:'와이파이·통화 안 됨',sound:'마이크·스피커·충전 이상',repair:'수리 이력'};
+var F={back:'뒷면 깨짐',camSpot:'카메라멍',camBroken:'카메라 고장·초점불량',lift:'들뜸',penMissing:'펜 없음',bio:'지문·얼굴인식 안 됨',wifi:'와이파이·통화 안 됨',sound:'마이크·스피커·충전 이상',repair:'수리 이력'};
 function gb(g){return !g?'용량 모름':g>=1024?g/1024+'TB':g+'GB'}
 function go(e){e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
 function norm(s){return s.toLowerCase().replace(/iphone|아이폰|galaxy|갤럭시|\s|sm-/g,'').replace(/플러스|plus/g,'+').replace(/ultra/g,'울트라').replace(/promax|프맥/g,'프로맥스').replace(/pro/g,'프로').replace(/max/g,'맥스').replace(/mini/g,'미니').replace(/air/g,'에어').replace(/note/g,'노트').replace(/fold/g,'폴드').replace(/flip/g,'플립').replace(/^z/,'')}
@@ -338,7 +338,7 @@ function pick(x){
 function cond(){
   if(S.power===false)return ['전원 안 켜짐'];
   var a=[];if(S.look)a.push({A:'거의 새 폰',B:'생활기스',C:'찍힘 있음',D:'많이 찍힘'}[S.look]);
-  if(S.crack!==null)a.push(S.crack?'액정 깨짐':'액정 정상');if(S.lcd)a.push({ok:'화면 정상',bad:'잔상·멍·줄',off:'화면 안 나옴'}[S.lcd]);
+  if(S.crack!==null)a.push(S.crack?'액정 깨짐':'액정 정상');if(S.lcd)a.push({ok:'화면 정상',bad:'LCD파손(잔상·멍·줄)',off:'화면 안 나옴'}[S.lcd]);
   if(m&&m.brand==='apple'&&S.battery)a.push('배터리 '+S.battery+'%');for(var k in F)if(S.f[k])a.push(F[k]);return a;
 }
 function missing(){
