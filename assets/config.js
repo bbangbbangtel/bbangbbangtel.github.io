@@ -25,6 +25,9 @@ window.BUSINESS_CONFIG = {
   // 공식 홈페이지
   websiteUrl: "https://bbangbbangtel.github.io/",
 
+  // 중고폰 견적 서버 (quote.html 이 사용)
+  quoteUrl: "https://script.google.com/macros/s/AKfycbzZfXP8rJ0eZW0rWOZOWQT8VWjbPJN93jDw7d4gql-JqtqSoGPsBDciCPBCx5ySwMa0/exec",
+
   // 대표 공유 이미지
   ogImage: "https://bbangbbangtel.github.io/assets/og-image.png?v=20261227b",
 
