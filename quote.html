@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>중고폰 예상 견적 바로 보기 | 케이스뱅크 광주</title>
+<meta name="description" content="기종과 폰 상태만 고르면 오늘 시세로 예상 매입가를 바로 보여 드립니다. 깨진 폰, 잔상 있는 폰도 됩니다. 광주 수완지구 케이스뱅크.">
+<meta name="robots" content="index,follow">
+<link rel="icon" type="image/svg+xml" href="assets/brand/symbol.svg">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css?v=20261230a">
+<link rel="canonical" href="https://bbangbbangtel.github.io/quote.html">
+<meta property="og:site_name" content="빵빵통신 · 케이스뱅크">
+<meta property="og:title" content="중고폰 예상 견적 바로 보기 | 케이스뱅크">
+<meta property="og:description" content="기종과 상태만 고르면 오늘 시세로 예상 매입가가 바로 나옵니다.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bbangbbangtel.github.io/quote.html">
+<meta property="og:image" content="https://bbangbbangtel.github.io/assets/og-image.png?v=20261227b">
+<style>
+
+body.qt{background:#fff}
+.qt header{position:relative}
+.q{width:min(680px,calc(100% - 36px));margin:0 auto;padding:36px 0 72px;font-size:16.5px;line-height:1.65;word-break:keep-all;color:#152036}
+.q p{margin:0}
+.q h1{margin:0 0 12px;font-size:clamp(31px,7vw,44px);line-height:1.2;font-weight:850;color:var(--dark)}
+.q h2{margin:0;font-size:25px;line-height:1.3;font-weight:850;letter-spacing:-.035em;color:var(--dark)}
+.q h3{margin:0 0 10px;font-size:17.5px;font-weight:800;color:var(--dark)}
+.q h3 small{margin-left:6px;font-size:14.5px;font-weight:500;letter-spacing:0;color:#5a6780}
+.q .top p{color:#43536f}
+.q .step{padding-top:44px}
+.q .step>h2{margin-bottom:18px}
+.q .step[hidden],.q [hidden]{display:none!important}
+.q button,.q input,.q textarea{font:inherit;color:inherit;letter-spacing:inherit}
+.q button{cursor:pointer}
+.q :is(button,input,textarea,summary,a,label):focus-visible,.q input:focus-visible+*{outline:3px solid #7fb0f5;outline-offset:2px}
+.q .ask{margin-top:30px}
+.q .mine+.ask{margin-top:0}
+.q .hint{margin-top:10px;font-size:14.5px;color:#5a6780}
+/* 고르는 단추 */
+.q .opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.q .opts.three{grid-template-columns:repeat(3,1fr)}
+.q .opt{min-height:54px;padding:12px 16px;border:1.5px solid #d5deeb;border-radius:14px;background:#fff;text-align:left;font-weight:700;line-height:1.35}
+.q .opt small{display:block;margin-top:3px;font-size:14px;font-weight:500;color:#5a6780}
+.q .opt:hover{border-color:#8fb4ee}
+.q .opt[aria-pressed=true]{border-color:var(--brand);background:#eaf2fe;color:#0043b5}
+.q .opt[aria-pressed=true] small{color:#33548d}
+.q .pic{padding:0 0 12px;overflow:hidden;display:flex;flex-direction:column}
+.q .pic img,.q .pic svg{display:block;width:100%;height:118px;object-fit:cover;margin-bottom:10px;background:#eef3fa}
+.q .pic span{padding:0 14px}
+.q .row{display:flex;flex-wrap:wrap;gap:8px}
+.q .chip{min-height:46px;padding:9px 17px;border:1.5px solid #d5deeb;border-radius:999px;background:#fff;font-weight:700}
+.q .chip[aria-pressed=true]{border-color:var(--brand);background:var(--brand);color:#fff}
+/* 기종 */
+.q .tabs{display:grid;grid-template-columns:repeat(3,1fr);padding:4px;border-radius:14px;background:#eef3fa}
+.q .tabs button{min-height:46px;border:0;border-radius:11px;background:none;font-weight:800;color:#43536f}
+.q .tabs button[aria-pressed=true]{background:#fff;color:var(--dark);box-shadow:0 1px 4px rgba(0,32,91,.16)}
+.q .field{width:100%;min-height:52px;padding:12px 16px;border:1.5px solid #c6d2e3;border-radius:14px;background:#fff}
+.q .field::placeholder{color:#68758c}
+.q #find{margin:12px 0}
+.q .groups{display:flex;gap:7px;overflow-x:auto;padding:2px 2px 12px;scrollbar-width:thin}
+.q .groups .chip{flex:none;min-height:42px;padding:7px 15px;font-size:15.5px}
+.q .models{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.q .picked{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-radius:16px;background:#eaf2fe;font-weight:800;font-size:18.5px;color:var(--dark)}
+.q .link{border:0;background:none;padding:8px;font-weight:700;color:var(--brand);white-space:nowrap}
+/* 내 폰 그림 */
+.q .mine{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:18px;margin:0 -10px 26px;padding:12px 10px;background:#fff;border-bottom:1px solid var(--line)}
+.q .mine svg{flex:none;width:118px;height:96px}
+.q .mine b{display:block;font-size:16.5px;color:var(--dark)}
+.q .mine p{font-size:14.5px;line-height:1.45;color:#43536f}
+.q .mine g{transition:opacity .25s}
+/* 배터리 */
+.q .bat{display:flex;align-items:center;gap:16px}
+.q .bat output{flex:none;width:78px;font-size:27px;font-weight:850;letter-spacing:-.03em;color:var(--dark);font-variant-numeric:tabular-nums}
+.q .bat input{flex:1;min-width:0;height:32px;accent-color:var(--brand)}
+.q .check{display:flex;gap:11px;align-items:flex-start;padding:7px 0;font-size:15.5px;cursor:pointer}
+.q .check input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:var(--brand)}
+/* 초기화 */
+.q .warn{padding:18px 20px;border-radius:16px;background:#fff4e0;color:#5c3f05;font-size:15.5px}
+.q .warn b{display:block;margin-bottom:3px;font-size:17px;color:#7a4c00}
+.q .opts.one{grid-template-columns:1fr;margin-top:14px}
+.q details{margin-top:12px;border:1px solid var(--line);border-radius:14px}
+.q summary{padding:14px 18px;font-weight:700;cursor:pointer}
+.q details div{padding:0 18px 16px;font-size:15.5px;color:#33415e}
+.q details ol{margin:4px 0 12px;padding-left:20px}
+/* 견적 */
+.q .go{display:block;width:100%;min-height:60px;margin-top:28px;border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:18.5px;font-weight:800}
+.q .go:hover{background:#0049c4}
+.q .go:disabled{background:#8aa0c2;cursor:default}
+.q .left{margin-top:12px;text-align:center;font-size:15px;color:#a13a00}
+.q .result{padding:30px 26px;border-radius:26px;background:var(--dark);color:#c9d8f0;scroll-margin-top:12px}
+.q .result .what{font-weight:700;color:#fff}
+.q .result .sum{margin:14px 0 4px;font-size:clamp(38px,11vw,56px);line-height:1.15;font-weight:850;letter-spacing:-.045em;color:#fff;font-variant-numeric:tabular-nums}
+.q .result .sum.txt{font-size:29px;line-height:1.35}
+.q .result .cond{font-size:15px}
+.q .result .visit{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.22);color:#fff;font-weight:600}
+.q .result .day{margin-top:8px;font-size:14.5px}
+.q .result .alt{margin-top:16px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.12);color:#fff}
+.q .send{margin-top:40px}
+.q .send>p{margin:6px 0 20px;color:#43536f}
+.q .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:22px}
+.q .shot{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;aspect-ratio:1;border:1.5px dashed #9fb3d1;border-radius:14px;background:#f5f8fd center/cover;text-align:center;font-size:14.5px;font-weight:700;line-height:1.35;color:#33415e;cursor:pointer;overflow:hidden}
+.q .shot input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.q .shot small{font-weight:500;font-size:13px;color:#5a6780}
+.q .shot.on{border:2px solid var(--brand)}
+.q .shot.on span{position:absolute;left:0;right:0;bottom:0;padding:5px;background:rgba(0,32,91,.82);color:#fff;font-size:13px}
+.q .shot.on small{display:none}
+.q .lab{display:block;margin:14px 0 6px;font-weight:700}
+.q .calls{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+.q .calls a{display:grid;place-items:center;min-height:52px;border:1.5px solid #c6d2e3;border-radius:999px;font-weight:700}
+.q .send>.err{margin-top:12px;color:#b3261e;font-weight:600}
+.q .done{padding:28px 24px;border-radius:22px;background:#eaf2fe}
+.q .done b{font-size:21px;color:var(--dark)}
+@media(max-width:420px){.q .opts.three{grid-template-columns:1fr 1fr}.q .opt{padding:11px 13px}.q .pic{padding:0 0 11px}.q .calls a{font-size:15.5px}}
+@media(prefers-reduced-motion:reduce){.q *{transition:none!important;scroll-behavior:auto!important}}
+
+</style>
+</head>
+<body class="qt">
+<!-- 상단 안내 -->
+<div class="topbar">
+
+  <div class="container">
+
+    <span>
+      케이스뱅크 중고폰 매입 안내
+    </span>
+
+    <span>
+      선불폰 · 중고폰 매입
+    </span>
+
+  </div>
+
+</div>
+
+
+
+<!-- 상단 메뉴 -->
+<header>
+
+  <div class="container nav">
+
+    <a class="logo"
+       href="index.html"><img src="assets/brand/logo.svg" width="121" height="40" alt="빵빵통신"></a>
+
+
+    <button class="menu-btn"
+            aria-label="메뉴">
+
+      ☰
+
+    </button>
+
+
+    <nav class="navlinks"><a href="prepaid.html">개통 방법</a><a href="face-auth.html">안면인증</a><a href="prepaid.html#plans">요금제</a><a href="usedphone.html">중고폰 매입</a><a href="quote.html">내 폰 견적</a><a class="cta" href="https://www.n-telecom.co.kr/bbangbbangtel">개통하기</a></nav>
+
+  </div>
+
+</header>
+
+
+
+
+<main class="q" id="q">
+<div class="top">
+  <h1>내 폰, 오늘 얼마일까요?</h1>
+  <p>기종과 상태를 고르면 오늘 시세로 예상 매입가가 바로 나옵니다. 정확한 금액은 폰 상태를 직접 봐야 나옵니다.</p>
+</div>
+
+<section class="step" id="s1">
+  <h2>1. 어떤 폰인가요?</h2>
+  <div id="chooser">
+    <div class="tabs" id="tabs"><button type="button" data-b="apple">아이폰</button><button type="button" data-b="samsung">갤럭시</button><button type="button" data-b="lg">LG</button></div>
+    <input class="field" id="find" type="search" placeholder="기종 이름이나 모델번호 (예: S23, A245)" aria-label="기종 찾기" autocomplete="off">
+    <div class="groups" id="groups"></div>
+    <div class="models" id="models"><p class="hint">기종을 불러오는 중입니다.</p></div>
+    <p class="hint" id="where"></p>
+  </div>
+  <div id="chosen" hidden>
+    <div class="picked"><span id="pname"></span><button type="button" class="link" id="repick">기종 바꾸기</button></div>
+    <div class="ask" style="margin-top:22px"><h3>저장용량</h3><div class="row" id="stor"></div></div>
+  </div>
+</section>
+
+<section class="step" id="s2" hidden>
+  <h2>2. 상태를 골라 주세요</h2>
+  <div class="mine" aria-live="polite">
+    <svg viewBox="0 0 118 96" aria-hidden="true">
+      <defs><clipPath id="scr"><rect x="7" y="5" width="41" height="86" rx="6"/></clipPath></defs>
+      <rect x="3" y="1" width="49" height="94" rx="10" fill="#33415e"/><rect id="gScr" x="7" y="5" width="41" height="86" rx="6" fill="#cfe1fb"/>
+      <g id="gBad" opacity="0" clip-path="url(#scr)"><ellipse cx="46" cy="66" rx="13" ry="17" fill="#111b30"/><ellipse cx="36" cy="84" rx="12" ry="9" fill="#111b30"/><path d="M19 5V91M22 5V91" stroke="#2f9e6e" stroke-width="1.3"/></g>
+      <g id="gCrack" opacity="0" clip-path="url(#scr)" stroke="#00205b" stroke-width="1.1" fill="none"><path d="M17 26L48 8M17 26L7 12M17 26L30 91M17 26L48 44M17 26L7 48M17 26L25 5M26 17L33 34L24 50L9 43M37 12L45 41L28 74L7 66"/></g>
+      <g id="gBat" opacity="0"><rect x="16" y="41" width="21" height="12" rx="2.5" fill="none" stroke="#fff" stroke-width="1.6"/><rect x="38" y="45" width="2" height="4" fill="#fff"/><rect x="18" y="43" width="4" height="8" fill="#fff"/></g>
+      <rect id="gBody" x="66" y="1" width="49" height="94" rx="10" fill="#8ea3c2"/><rect x="71" y="6" width="19" height="25" rx="6" fill="#647a9d"/><circle cx="80.5" cy="13" r="4.4" fill="#152036"/><circle cx="80.5" cy="24" r="4.4" fill="#152036"/>
+      <g id="gSpot" opacity="0" fill="#d94fb2"><circle cx="79" cy="12" r="1.8"/><circle cx="82" cy="25" r="1.8"/></g>
+      <g id="gCam" opacity="0" stroke="#fff" stroke-width="1"><path d="M73 8L88 29M88 9L74 28M71 19H90"/></g>
+      <g id="gBack" opacity="0" stroke="#fff" stroke-width="1.1" fill="none"><path d="M101 66L115 48M101 66L115 84M101 66L84 95M101 66L66 74M101 66L74 38M101 66L104 34M109 56L103 47L88 53L83 71L92 81L107 75"/></g>
+      <g id="gDent" opacity="0" fill="#fff"><path d="M2 24l4 3-4 4zM2 70l3 3-3 3zM116 60l-4 3 4 4z"/></g><g id="gDent2" opacity="0" fill="#fff"><path d="M53 40l-5 4 5 5zM53 82l-4 3 4 3zM65 86l5 3-5 4zM116 22l-5 4 5 4zM20 96l4-5 4 5z"/></g>
+    </svg>
+    <div><b id="mName"></b><p id="mText"></p></div>
+  </div>
+  <div class="ask"><h3>전원이 켜지나요?</h3><div class="opts" data-k="power"><button type="button" class="opt" data-v="1">켜져요</button><button type="button" class="opt" data-v="0">안 켜져요</button></div></div>
+  <div id="live">
+  <div class="ask"><h3>겉에 찍힘이 어느 정도인가요?</h3><div class="opts" data-k="look">
+    <button type="button" class="opt" data-v="A">거의 새 폰<small>흠집이 안 보여요</small></button>
+    <button type="button" class="opt" data-v="B">생활기스<small>잔기스만 있어요</small></button>
+    <button type="button" class="opt" data-v="C">찍힘 있음<small>모서리가 한두 곳 찍혔어요</small></button>
+    <button type="button" class="opt" data-v="D">많이 찍힘<small>여러 곳이 패이거나 휘었어요</small></button></div></div>
+  <div class="ask"><h3>액정 유리가 깨졌나요?</h3><div class="opts" data-k="crack">
+    <button type="button" class="opt pic" data-v="0"><svg viewBox="0 0 160 118" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="118" fill="#dfe8f5"/><rect x="50" y="12" width="60" height="130" rx="10" fill="#33415e"/><rect x="54" y="16" width="52" height="126" rx="7" fill="#fff"/></svg><span>안 깨졌어요</span></button>
+    <button type="button" class="opt pic" data-v="1"><img src="assets/usedphone/front.webp" alt="" loading="lazy"><span>깨졌어요<small>실금도 포함</small></span></button></div></div>
+  <div class="ask"><h3>화면은 잘 나오나요?</h3><div class="opts three" data-k="lcd">
+    <button type="button" class="opt pic" data-v="ok"><svg viewBox="0 0 160 118" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="160" height="118" fill="#dfe8f5"/><rect x="50" y="12" width="60" height="130" rx="10" fill="#33415e"/><rect x="54" y="16" width="52" height="126" rx="7" fill="#8fbcff"/></svg><span>깨끗해요</span></button>
+    <button type="button" class="opt pic" data-v="bad"><img src="assets/usedphone/spot.webp" alt="" loading="lazy"><span>잔상·멍·줄<small>터치 불량도 포함</small></span></button>
+    <button type="button" class="opt pic" data-v="off"><img src="assets/usedphone/screen.webp" alt="" loading="lazy"><span><i id="offT" style="font-style:normal">안 나와요</i><small id="offS">화면이 거의 안 보여요</small></span></button></div>
+    <p class="hint">흰 화면을 띄워 보면 잔상이 잘 보입니다.</p></div>
+  <div class="ask" id="batAsk"><h3>배터리 성능은 몇 %인가요?</h3>
+    <div class="bat"><output id="batO" for="batI">?</output><input type="range" id="batI" min="60" max="100" value="100" aria-label="배터리 성능 퍼센트"></div>
+    <label class="check"><input type="checkbox" id="batX"> 잘 모르겠어요</label>
+    <p class="hint">설정 &gt; 배터리 &gt; 배터리 성능 상태에 나옵니다.</p></div>
+  <div class="ask"><h3>해당되는 것을 모두 눌러 주세요</h3><div class="row" id="more">
+    <button type="button" class="chip" data-f="back">뒷면 깨짐</button><button type="button" class="chip" data-f="camSpot">카메라멍 (사진에 점·얼룩)</button><button type="button" class="chip" data-f="camBroken">카메라 깨짐·고장</button>
+    <button type="button" class="chip" data-f="lift">화면·뒷판 들뜸</button><button type="button" class="chip" data-f="penMissing">펜 없음·고장</button><button type="button" class="chip" data-f="bio">지문·얼굴인식 안 됨</button>
+    <button type="button" class="chip" data-f="wifi">와이파이·통화 안 됨</button><button type="button" class="chip" data-f="sound">마이크·스피커·충전 이상</button><button type="button" class="chip" data-f="repair">사설 수리한 적 있음</button><button type="button" class="chip" data-f="none">해당 없음</button></div></div>
+  </div>
+</section>
+
+<section class="step" id="s3" hidden>
+  <h2>3. 초기화할 수 있나요?</h2>
+  <div class="warn"><b>초기화는 필수입니다</b>계정 잠금이 남아 초기화가 안 되면 상태가 좋아도 액정(LCD) 파손폰보다 낮은 금액이나 폐폰 가격으로 책정됩니다.</div>
+  <div class="opts one" data-k="reset">
+    <button type="button" class="opt" data-v="done">초기화했어요</button>
+    <button type="button" class="opt" data-v="later">아직이지만 할 수 있어요<small>계정과 비밀번호를 알고 있어요</small></button>
+    <button type="button" class="opt" data-v="locked">초기화가 안 돼요<small>계정이나 비밀번호를 몰라요</small></button></div>
+  <details><summary>초기화하는 방법 보기</summary><div>
+    <b>아이폰</b><ol><li>사진·연락처·카카오톡·인증서를 백업합니다</li><li>설정 맨 위 내 이름을 눌러 로그아웃합니다 (나의 iPhone 찾기도 꺼집니다)</li><li>설정 &gt; 일반 &gt; 전송 또는 iPhone 재설정 &gt; 모든 콘텐츠 및 설정 지우기</li></ol>
+    <b>갤럭시</b><ol><li>사진·연락처·카카오톡·인증서를 백업합니다</li><li>설정 &gt; 계정 및 백업 &gt; 계정 관리에서 구글과 삼성 계정을 지웁니다</li><li>설정 &gt; 일반 &gt; 초기화 &gt; 기기 전체 초기화</li></ol>
+    혼자 하기 어려우면 매장에 물어보세요.</div></details>
+  <button type="button" class="go" id="go">예상 매입가 보기</button>
+  <p class="left" id="left" role="status" hidden></p>
+</section>
+
+<section class="step" id="s4" hidden>
+  <div class="result" id="result" tabindex="-1" aria-live="polite"></div>
+  <form class="send" id="form" novalidate>
+    <h2>사진을 보내면 더 정확해집니다</h2>
+    <p>매장에서 사진을 보고 연락드립니다. 있는 사진만 올려도 됩니다.</p>
+    <div class="shots" id="shots"></div>
+    <label class="lab" for="fName">이름</label><input class="field" id="fName" maxlength="30" autocomplete="name">
+    <label class="lab" for="fTel">연락처</label><input class="field" id="fTel" type="tel" inputmode="tel" maxlength="14" placeholder="010-0000-0000" autocomplete="tel">
+    <label class="lab" for="fMemo">더 알려 주실 내용 (선택)</label><textarea class="field" id="fMemo" rows="3" maxlength="500" placeholder="예: 충전기 있어요, 주말에 방문할게요"></textarea>
+    <div style="margin-top:16px">
+      <label class="check"><input type="checkbox" id="cOwn"> <span>본인 폰이고 분실·도난 신고된 폰이 아닙니다</span></label>
+      <label class="check"><input type="checkbox" id="cAgree"> <span>견적 상담을 위해 이름·연락처·폰 사진을 받는 데 동의합니다. 90일 뒤 지웁니다.</span></label></div>
+    <button class="go" id="send">매장에 견적 요청하기</button>
+    <p class="err" id="err" role="alert" hidden></p>
+  </form>
+  <div class="calls"><a href="tel:01075535918">전화로 묻기</a><a href="https://pf.kakao.com/_xkvzXn" target="_blank" rel="noopener">카카오로 묻기</a></div>
+</section>
+</main>
+<!-- 하단 -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="logo"><img src="assets/brand/logo-white.svg" width="151" height="50" alt="빵빵통신"></div>
+<p>빵빵통신 선불폰 개통과 케이스뱅크 중고폰 매입을 안내합니다.<br>선불폰은 <b>본인 명의, 본인확인 후 개통</b>합니다.</p>
+<p>상호 : 케이스뱅크<br>
+주소 : 전남광주통합특별시 광산구 장신로 120 1층 106-1호<br>
+주차 : 본건물 주차장 (W여성병원 제2주차장)에 주차<br>
+전화 : 010-7553-5918 · 운영시간 10:00 ~ 22:00 (공휴일 및 연휴 시 변경 가능)</p>
+</div>
+<div>
+<b style="display:block;margin-bottom:8px">서비스</b>
+<a style="display:block;padding:4px 0" href="prepaid.html">개통 방법</a>
+<a style="display:block;padding:4px 0" href="face-auth.html">안면인증 안내</a>
+<a style="display:block;padding:4px 0" href="prepaid.html#plans">요금제</a>
+<a style="display:block;padding:4px 0" href="usedphone.html">중고폰 매입</a>
+</div>
+<div>
+<b style="display:block;margin-bottom:8px">상담</b>
+<a style="display:block;padding:4px 0" href="tel:01075535918">전화 상담</a>
+<a style="display:block;padding:4px 0" href="https://pf.kakao.com/_xkvzXn" target="_blank" rel="noopener">카카오 상담</a>
+<a style="display:block;padding:4px 0" href="https://www.n-telecom.co.kr/bbangbbangtel" target="_blank" rel="noopener">선불폰 개통하기</a>
+</div>
+</div>
+<div class="footer-bottom">
+<small>© <span data-year></span> 케이스뱅크. All rights reserved.</small>
+</div>
+</div>
+</footer>
+
+
+
+
+<script src="assets/config.js?v=20261231a"></script>
+<script src="assets/script.js?v=20261230a"></script>
+<script>
+(function(){
+'use strict';
+var cfg=window.BUSINESS_CONFIG||{},API=cfg.quoteUrl||'';
+var $=function(s){return document.querySelector(s)},$$=function(s,e){return [].slice.call((e||document).querySelectorAll(s))};
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function call(body){
+  if(window.QUOTE_API)return window.QUOTE_API(body);
+  if(!API)return Promise.reject(new Error('온라인 견적을 준비하고 있습니다. 전화나 카카오로 물어보시면 바로 알려 드립니다.'));
+  return fetch(API,{method:'POST',body:JSON.stringify(body)}).then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error);return r},function(){throw new Error('연결이 안 됩니다. 인터넷을 확인하고 다시 눌러 주세요.')});
+}
+var M=[],day='',brand='apple',group='',m=null,shown=false,seq=0;
+var S={storage:null,power:null,look:null,crack:null,lcd:null,reset:null,battery:null,batX:false,f:{}};
+var SHOTS=[['front','앞면','화면 켠 채로'],['back','뒷면','카메라까지'],['dmg','찍히거나 깨진 곳','가까이'],['bat','배터리 성능','설정 화면'],['x1','더 올리기',''],['x2','더 올리기','']],files={};
+var F={back:'뒷면 깨짐',camSpot:'카메라멍',camBroken:'카메라 고장',lift:'들뜸',penMissing:'펜 없음',bio:'지문·얼굴인식 안 됨',wifi:'와이파이·통화 안 됨',sound:'마이크·스피커·충전 이상',repair:'수리 이력'};
+function gb(g){return !g?'용량 모름':g>=1024?g/1024+'TB':g+'GB'}
+function go(e){e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+function norm(s){return s.toLowerCase().replace(/iphone|아이폰|galaxy|갤럭시|\s|sm-/g,'').replace(/플러스|plus/g,'+').replace(/ultra/g,'울트라').replace(/promax|프맥/g,'프로맥스').replace(/pro/g,'프로').replace(/max/g,'맥스').replace(/mini/g,'미니').replace(/air/g,'에어').replace(/note/g,'노트').replace(/fold/g,'폴드').replace(/flip/g,'플립').replace(/^z/,'')}
+function press(box,fn){$$('button',box).forEach(function(b){b.setAttribute('aria-pressed',String(!!fn(b)))})}
+
+function list(){
+  press($('#tabs'),function(b){return b.dataset.b===brand});
+  var q=norm($('#find').value),src=M.filter(function(x){return q?norm(x.name+x.code).indexOf(q)>=0:x.brand===brand}),gs=[];
+  if(!q)src.forEach(function(x){if(gs.indexOf(x.group)<0)gs.push(x.group)});
+  if(gs.indexOf(group)<0)group=gs[0]||'';
+  var G=$('#groups');G.textContent='';G.hidden=!!q||gs.length<2;
+  gs.forEach(function(g){var b=el('button','chip',g);b.type='button';b.setAttribute('aria-pressed',String(g===group));b.onclick=function(){group=g;var x=G.scrollLeft;list();G.scrollLeft=x};G.appendChild(b)});
+  var B=$('#models');B.textContent='';
+  src.filter(function(x){return q||x.group===group}).slice(0,40).forEach(function(x){var b=el('button','opt',x.name);b.type='button';if(x.code)b.appendChild(el('small','',x.code));b.onclick=function(){pick(x)};B.appendChild(b)});
+  if(!B.children.length)B.appendChild(el('p','hint','목록에 없는 기종입니다. 전화나 카카오로 물어보시면 확인해 드립니다.'));
+  $('#where').textContent=brand==='apple'&&!q?'기종을 모르면 설정 > 일반 > 정보에서 볼 수 있습니다.':'모델번호는 설정 > 휴대전화 정보에서 볼 수 있습니다.';
+}
+function pick(x){
+  m=x;S.storage=null;S.battery=null;S.batX=false;$('#batX').checked=false;$('#batI').value=100;delete S.f.penMissing;
+  $('#chooser').hidden=true;$('#chosen').hidden=false;$('#pname').textContent=x.name;
+  var R=$('#stor');R.textContent='';x.storages.concat([0]).forEach(function(g){var b=el('button','chip',g?gb(g):'모르겠어요');b.type='button';b.onclick=function(){var first=S.storage===null;S.storage=g;press(R,function(y){return y===b});step();if(first)go($('#s2'))};b.setAttribute('aria-pressed','false');R.appendChild(b)});
+  $('#batAsk').hidden=x.brand!=='apple';$('[data-f=penMissing]').hidden=!x.pen;
+  $('#offT').textContent=x.fold?'안쪽·바깥 둘 다':'안 나와요';$('#offS').textContent=x.fold?'두 화면 모두 이상해요':'화면이 거의 안 보여요';
+  shown=false;$('#s4').hidden=true;step();go($('#s1'));
+}
+function cond(){
+  if(S.power===false)return ['전원 안 켜짐'];
+  var a=[];if(S.look)a.push({A:'거의 새 폰',B:'생활기스',C:'찍힘 있음',D:'많이 찍힘'}[S.look]);
+  if(S.crack!==null)a.push(S.crack?'액정 깨짐':'액정 정상');if(S.lcd)a.push({ok:'화면 정상',bad:'잔상·멍·줄',off:'화면 안 나옴'}[S.lcd]);
+  if(m&&m.brand==='apple'&&S.battery)a.push('배터리 '+S.battery+'%');for(var k in F)if(S.f[k])a.push(F[k]);return a;
+}
+function missing(){
+  if(!m)return '기종';if(S.storage===null)return '저장용량';if(S.power===null)return '전원';
+  if(S.power){if(!S.look)return '찍힘 정도';if(S.crack===null)return '액정 유리';if(!S.lcd)return '화면 상태';if(m.brand==='apple'&&!S.battery&&!S.batX)return '배터리 성능';if(!Object.keys(S.f).some(function(k){return S.f[k]}))return '해당되는 것 (없으면 해당 없음)'}
+  if(!S.reset)return '초기화 여부';return '';
+}
+function vis(id,on){$('#'+id).setAttribute('opacity',on?1:0)}
+function step(){
+  $('#s2').hidden=S.storage===null;$('#s3').hidden=S.storage===null||S.power===null;$('#live').hidden=S.power===false;
+  if(m){$('#mName').textContent=m.name+(S.storage?' '+gb(S.storage):'');$('#mText').textContent=cond().join(', ')||'고르는 대로 여기에 표시됩니다'}
+  var on=S.power!==false;
+  vis('gCrack',on&&S.crack);vis('gBad',on&&S.lcd==='bad');vis('gBat',!on);$('#gScr').setAttribute('fill',!on||S.lcd==='off'?'#152036':'#cfe1fb');
+  vis('gBack',S.f.back);vis('gSpot',S.f.camSpot);vis('gCam',S.f.camBroken);vis('gDent',S.look==='C'||S.look==='D');vis('gDent2',S.look==='D');
+  $('#batO').textContent=S.battery?S.battery+'%':'?';
+  $$('[data-k]').forEach(function(b){var k=b.dataset.k,v=S[k];press(b,function(x){return v!==null&&x.dataset.v===(v===true?'1':v===false?'0':v)})});
+  press($('#more'),function(b){return S.f[b.dataset.f]});
+  if(!missing())$('#left').hidden=true;
+  if(shown){if(missing()){shown=false;$('#s4').hidden=true}else quote(false)}
+}
+function phone(){var p={model:m.id,storage:S.storage,power:S.power,look:S.look,crack:!!S.crack,lcd:S.lcd,reset:S.reset,battery:S.battery};for(var k in F)p[k]=!!S.f[k];return p}
+function won(p){var w=Math.round(p*10000);return w.toLocaleString('ko-KR')+'원'}
+function quote(jump){
+  var n=++seq,b=$('#go');b.disabled=true;b.textContent='시세 확인하는 중';
+  return call({action:'quote',phone:phone()}).then(function(r){if(n!==seq)return;render(r.quote);shown=true;$('#s4').hidden=false;if(jump){go($('#result'));$('#result').focus({preventScroll:true})}},function(e){if(n!==seq)return;$('#left').textContent=e.message;$('#left').hidden=false})
+  .then(function(){if(n===seq){b.disabled=false;b.textContent='예상 매입가 보기'}});
+}
+function render(q){
+  var R=$('#result');R.textContent='';R.appendChild(el('p','what',m.name+(S.storage?' '+gb(S.storage):'')));
+  if(q.kind==='price')R.appendChild(el('p','sum','약 '+won(q.price)));
+  else if(q.kind==='locked')R.appendChild(el('p','sum txt',q.max?'초기화가 안 되면 많아야 '+won(q.max):'초기화가 안 되면 폐폰 가격으로 봅니다'));
+  else R.appendChild(el('p','sum txt','이 상태는 매장에서 봐야 금액이 나옵니다'));
+  R.appendChild(el('p','cond',cond().join(', ')));
+  if(q.kind==='locked')R.appendChild(el('p','alt',(q.ifReset?'초기화만 되면 약 '+won(q.ifReset)+'입니다. ':'')+'계정 찾는 방법부터 매장에 물어보세요.'));
+  R.appendChild(el('p','visit','정확한 견적은 폰 상태를 직접 봐야 나옵니다. 고른 내용과 실제 상태가 다르면 금액이 달라집니다.'));
+  if(q.kind==='price'&&S.reset==='later')R.appendChild(el('p','day','초기화를 마친 폰 기준입니다. 계정이 안 풀리면 폐폰 가격까지 내려갈 수 있습니다.'));
+  if(q.kind==='price'&&m.brand==='apple'&&!S.battery)R.appendChild(el('p','day','배터리 성능이 낮으면 금액이 내려갑니다. 확인해서 다시 넣어 보세요.'));
+  if(day){var d=day.split('-');R.appendChild(el('p','day',+d[1]+'월 '+ +d[2]+'일 시세 기준이며 시세는 매일 바뀝니다.'))}
+}
+$('#tabs').onclick=function(e){var b=e.target.closest('button');if(!b)return;brand=b.dataset.b;group='';$('#find').value='';list()};
+$('#find').oninput=list;
+$('#repick').onclick=function(){$('#chooser').hidden=false;$('#chosen').hidden=true;$('#s2').hidden=$('#s3').hidden=$('#s4').hidden=true;shown=false;m=null;list()};
+$$('[data-k]').forEach(function(box){box.onclick=function(e){var b=e.target.closest('.opt');if(!b)return;var k=box.dataset.k,v=b.dataset.v;S[k]=k==='power'||k==='crack'?v==='1':v;step()}});
+$('#more').onclick=function(e){var b=e.target.closest('.chip');if(!b)return;var k=b.dataset.f,v=!S.f[k];if(k==='none')S.f=v?{none:true}:{};else{S.f[k]=v;delete S.f.none}step()};
+$('#batI').oninput=function(){S.battery=+this.value;S.batX=false;$('#batX').checked=false;$('#batO').textContent=S.battery+'%'};
+$('#batI').onchange=$('#batI').onclick=function(){S.battery=+this.value;S.batX=false;$('#batX').checked=false;step()};
+$('#batX').onchange=function(){S.batX=this.checked;if(this.checked)S.battery=null;step()};
+$('#go').onclick=function(){var x=missing();if(x){$('#left').textContent='아직 안 고른 항목: '+x;$('#left').hidden=false;return}quote(true)};
+SHOTS.forEach(function(s){var L=el('label','shot'),t=el('span','',s[1]),i=el('input');i.type='file';i.accept='image/*';i.setAttribute('aria-label',s[1]+' 사진');L.appendChild(t);L.appendChild(el('small','',s[2]));L.appendChild(i);
+  i.onchange=function(){var f=i.files[0];if(!f)return;t.textContent='여는 중';shrink(f).then(function(d){files[s[0]]=d.split(',')[1];L.style.backgroundImage='url('+d+')';L.classList.add('on');t.textContent=s[1]},function(){t.textContent='열 수 없는 사진'})};$('#shots').appendChild(L)});
+function shrink(f){return new Promise(function(ok,no){var u=URL.createObjectURL(f),i=new Image();i.onload=function(){var k=Math.min(1,1400/Math.max(i.width,i.height)),c=el('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.8))};i.onerror=function(){URL.revokeObjectURL(u);no()};i.src=u})}
+$('#form').onsubmit=function(e){
+  e.preventDefault();var E=$('#err'),b=$('#send'),tel=$('#fTel').value.replace(/[^\d]/g,''),no=function(t,f){E.textContent=t;E.hidden=false;if(f)f.focus()};E.hidden=true;
+  if(!$('#fName').value.trim())return no('이름을 적어 주세요.',$('#fName'));if(!/^0\d{8,10}$/.test(tel))return no('연락처를 다시 확인해 주세요.',$('#fTel'));
+  if(!$('#cOwn').checked||!$('#cAgree').checked)return no('위 두 가지 확인에 체크해 주세요.',$('#cOwn').checked?$('#cAgree'):$('#cOwn'));
+  b.disabled=true;b.textContent='보내는 중';
+  call({action:'submit',phone:phone(),name:$('#fName').value,tel:tel,memo:$('#fMemo').value,owner:true,agree:true,photos:SHOTS.map(function(s){return files[s[0]]}).filter(Boolean)}).then(function(r){
+    var D=el('div','done');D.appendChild(el('b','','견적 요청을 받았습니다'));D.appendChild(el('p','','접수번호 '+r.no+'. 매장에서 확인하고 연락드리겠습니다. 방문하실 때 접수번호를 말씀해 주세요.'));$('#form').replaceWith(D);go(D);
+  },function(x){no(x.message);b.disabled=false;b.textContent='매장에 견적 요청하기'});
+};
+call({action:'catalog'}).then(function(r){M=r.models;day=r.date;list()},function(e){$('#models').textContent='';$('#models').appendChild(el('p','hint',e.message))});
+})();
+</script>
+</body>
+</html>
